@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarek Elsayed, media buyer</title>
+<meta name="claude:search" content="The portfolio site of Tarek Elsayed, a performance media buyer and strategist in Alexandria, Egypt, working across Egypt, Saudi Arabia, the UAE, Qatar and the United States. Black and gold with a Bodoni wordmark, switchable between English and Arabic. Four case studies told as stories with real spend and return, a clickable client list that opens each account's numbers, and a gallery of Ads Manager, Shopify and Google Ads screenshots as proof.">
+<meta name="description" content="Performance media buyer and strategist. Four years, five markets, 25+ brands. Case studies with real spend, real returns, and the dashboards behind them.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Crect x='9' y='9' width='46' height='46' fill='none' stroke='%23C9A227' stroke-width='2'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='25' fill='%23C9A227' text-anchor='middle'%3ETE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Manrope:wght@200;300;400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Bodoni wordmark + Manrope UI on near-black, one gold accent.
+     Everything sits on a single 12-column rhythm with 1px gold-tinted rules. */
+  :root{
+    --ink:#09090A; --ink-2:#0F0F10; --ink-3:#151517; --ink-4:#1C1C1E;
+    --gold:#C9A227; --gold-2:#E6CB7A; --gold-dim:rgba(201,162,39,.22); --gold-wash:rgba(201,162,39,.05);
+    --bone:#F4F2ED; --mut:#8B877E; --mut-2:#B5B0A4; --line:#232326; --line-2:#2E2E31;
+    --disp:"Bodoni Moda",Didot,Georgia,serif;
+    --ui:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --ar:"IBM Plex Sans Arabic","Segoe UI",system-ui,sans-serif;
+    --gut:clamp(18px,4.2vw,56px); --maxw:1240px; --rail:62px;
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ink);color:var(--bone);font-family:var(--ui);font-weight:300;
+       line-height:1.68;letter-spacing:.004em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  html[dir="rtl"] body{font-family:var(--ar);line-height:1.95;letter-spacing:0}
+  h1,h2,h3{font-family:var(--disp);font-weight:400;margin:0;text-wrap:balance;letter-spacing:-.015em}
+  html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3{font-family:var(--ar);font-weight:500;letter-spacing:0}
+  p{margin:0}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .w{max-width:var(--maxw);margin:0 auto;padding-inline:var(--gut)}
+  .lbl{font-family:var(--ui);font-size:10px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+  html[dir="rtl"] .lbl{font-family:var(--ar);letter-spacing:.04em;font-size:12px;font-weight:500}
+  .n{font-variant-numeric:tabular-nums}
+  html[dir="rtl"] .n{direction:ltr;unicode-bidi:isolate;text-align:right}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+  /* ---------- the one section header pattern, used everywhere ---------- */
+  .sh{display:flex;align-items:center;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line);
+      margin-bottom:clamp(28px,4.4vw,52px)}
+  .sh .no{font-family:var(--disp);font-size:13px;color:var(--gold);letter-spacing:.1em;flex:none}
+  html[dir="rtl"] .sh .no{font-family:var(--ui)}
+  .sh .nm{flex:1}
+  .sh .ct{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);flex:none}
+  html[dir="rtl"] .sh .ct{letter-spacing:.02em;font-size:12px}
+  .sec{padding-block:clamp(56px,8.5vw,110px);border-bottom:1px solid var(--line)}
+  .h2{font-size:clamp(27px,3.9vw,44px);line-height:1.1}
+  .lede{font-size:clamp(14.5px,1.6vw,16.5px);color:var(--mut);max-width:62ch;margin-top:16px}
+</style>
+</head>
+<body>
+<style>
+  .prog{position:fixed;top:0;inset-inline:0;height:2px;z-index:70;pointer-events:none}
+  .prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-2));
+          box-shadow:0 0 12px rgba(201,162,39,.6)}
+  html[dir="rtl"] .prog i{margin-inline-start:auto}
+</style>
+<div class="prog" aria-hidden="true"><i id="bar"></i></div>
+
+<style>
+  .nav{position:sticky;top:0;z-index:50;background:rgba(9,9,10,.88);backdrop-filter:blur(16px);
+       border-bottom:1px solid var(--line);transition:box-shadow .3s}
+  .nav.on{box-shadow:0 1px 0 var(--gold-dim)}
+  .nav .w{display:flex;align-items:center;justify-content:space-between;gap:14px;height:62px}
+  .mk{display:flex;align-items:center;gap:11px}
+  .mk .bx{width:30px;height:30px;border:1px solid var(--gold);display:grid;place-items:center;flex:none}
+  .mk .bx b{font-family:var(--disp);font-size:13px;font-weight:400;color:var(--gold);line-height:1}
+  .mk .tx{font-family:var(--disp);font-size:15px;color:var(--bone);white-space:nowrap;letter-spacing:.01em}
+  .mk .tx i{font-style:italic;color:var(--gold)}
+  .nvl{display:flex;gap:28px;font-size:12px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
+  html[dir="rtl"] .nvl{letter-spacing:0;font-size:13.5px;text-transform:none;font-weight:400}
+  .nvl a{position:relative;padding-block:4px;transition:color .22s}
+  .nvl a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:var(--gold);
+                transform:scaleX(0);transition:transform .3s}
+  .nvl a:hover,.nvl a.on{color:var(--gold)}
+  .nvl a:hover::after,.nvl a.on::after{transform:scaleX(1)}
+  .lang{display:flex;border:1px solid var(--line-2);flex:none}
+  .lang button{background:none;border:0;color:var(--mut);font-family:var(--ui);font-size:11px;font-weight:600;
+               letter-spacing:.12em;padding:6px 11px;cursor:pointer;transition:.2s}
+  .lang button[aria-pressed="true"]{background:var(--gold);color:var(--ink)}
+  @media (max-width:880px){ .nvl{display:none} }
+  @media (max-width:420px){ .mk .tx{display:none} }
+</style>
+<nav class="nav">
+  <div class="w">
+    <a class="mk" href="#top" aria-label="Tarek Elsayed">
+      <span class="bx"><b>TE</b></span>
+      <span class="tx">Tarek <i>Elsayed</i></span>
+    </a>
+    <div class="nvl">
+      <a href="#about" data-ar="نبذة">About</a>
+      <a href="#clients" data-ar="العملاء">Clients</a>
+      <a href="#work" data-ar="الحملات">Case files</a>
+      <a href="#proof" data-ar="الإثبات">Proof</a>
+      <a href="#method" data-ar="الطريقة">Method</a>
+      <a href="#contact" data-ar="تواصل">Contact</a>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="b-en" aria-pressed="true" onclick="setLang('en')">EN</button>
+      <button id="b-ar" aria-pressed="false" onclick="setLang('ar')">ع</button>
+    </div>
+  </div>
+</nav>
+
+<style>
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+        padding-block:clamp(54px,9vw,112px) clamp(34px,5vw,66px)}
+  .hero-glow{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .6s;
+             background:radial-gradient(460px 460px at var(--mx,72%) var(--my,26%),rgba(201,162,39,.15),transparent 70%)}
+  .hero:hover .hero-glow{opacity:1}
+  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+                background:radial-gradient(900px 440px at 80% 0%,rgba(201,162,39,.1),transparent 62%)}
+  .hero .w{position:relative}
+  .hero-top{display:flex;justify-content:space-between;align-items:baseline;gap:20px;
+            padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .wordmark{margin-top:clamp(26px,4vw,46px)}
+  .wordmark .one{font-family:var(--disp);font-weight:400;font-size:clamp(54px,11.5vw,146px);line-height:.88;
+                 display:block;color:var(--bone);letter-spacing:-.025em}
+  .wordmark .two{font-family:var(--disp);font-weight:400;font-style:italic;
+                 font-size:clamp(54px,11.5vw,146px);line-height:.88;display:block;color:var(--gold);
+                 letter-spacing:-.015em;margin-inline-start:clamp(26px,7vw,96px)}
+  html[dir="rtl"] .wordmark .one,html[dir="rtl"] .wordmark .two{font-family:var(--disp)}
+  html[dir="rtl"] .wordmark{direction:ltr;text-align:right}
+  .hero-foot{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(22px,4vw,56px);
+             margin-top:clamp(30px,4.5vw,52px);padding-top:clamp(22px,3vw,34px);border-top:1px solid var(--line)}
+  .hero-foot .lead{font-size:clamp(15px,1.75vw,18px);color:var(--mut-2);max-width:44ch;font-weight:300}
+  .hero-foot .lead b{color:var(--bone);font-weight:500}
+  .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 23px;font-size:11.5px;font-weight:600;
+       letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--gold);position:relative;
+       overflow:hidden;isolation:isolate;transition:color .25s,transform .25s}
+  html[dir="rtl"] .btn{letter-spacing:.02em;font-size:13px;text-transform:none;font-weight:500}
+  .btn::before{content:"";position:absolute;inset:0;background:var(--gold);transform:translateY(101%);
+               transition:transform .34s cubic-bezier(.22,.7,.3,1);z-index:-1}
+  .btn.fill{background:var(--gold);color:var(--ink)}
+  .btn.fill:hover{transform:translateY(-2px)}
+  .btn.line{color:var(--gold)}
+  .btn.line:hover{color:var(--ink)}
+  .btn.line:hover::before{transform:translateY(0)}
+  .facts{display:grid;gap:0;align-content:start}
+  .fact{display:flex;align-items:baseline;justify-content:space-between;gap:14px;
+        padding-block:11px;border-bottom:1px solid var(--line)}
+  .fact:first-child{border-top:1px solid var(--line)}
+  .fact .k{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);flex:none}
+  html[dir="rtl"] .fact .k{letter-spacing:.02em;font-size:12px}
+  .fact .v{font-size:13.5px;color:var(--mut-2);text-align:end}
+  @media (max-width:820px){ .hero-foot{grid-template-columns:1fr} }
+</style>
+<header class="hero" id="top">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="w">
+    <div class="hero-top">
+      <p class="lbl" data-ar="مشتري وسائط وستراتيجيست">Performance media buyer &amp; strategist</p>
+      <p class="lbl" style="color:var(--mut)" data-ar="الإسكندرية، مصر">Alexandria, Egypt</p>
+    </div>
+    <h1 class="wordmark"><span class="one">Tarek</span><span class="two">Elsayed</span></h1>
+    <div class="hero-foot">
+      <div>
+        <p class="lead" data-ar="أربع سنين بشتري وسائط إعلانية لبراندات في خمس أسواق. شغلي إن الفلوس اللي بتدخل الإعلان ترجع أكبر، ويكون واضح ليه رجعت كده. تحت هنا <b>الحملات بأرقامها الحقيقية</b> — وصور الداشبورد نفسها.">Four years buying media for brands across five markets. My job is to make the money that goes into an ad come back bigger &mdash; and to show exactly why it did. Below are <b>real campaigns with real numbers</b>, and the dashboards they came from.</p>
+        <div class="cta">
+          <a class="btn fill" href="#work" data-ar="شوف الحملات">See the case files</a>
+          <a class="btn line" href="#proof" data-ar="شوف الداشبورد">See the dashboards</a>
+        </div>
+      </div>
+      <div class="facts">
+        <div class="fact"><span class="k" data-ar="الخبرة">Experience</span><span class="v n" data-ar="٤ سنين · +٢٥ براند">4 years &middot; 25+ brands</span></div>
+        <div class="fact"><span class="k" data-ar="الأسواق">Markets</span><span class="v" data-ar="مصر · السعودية · الإمارات · قطر · أمريكا">Egypt &middot; KSA &middot; UAE &middot; Qatar &middot; USA</span></div>
+        <div class="fact"><span class="k" data-ar="المنصات">Platforms</span><span class="v" data-ar="ميتا · تيك توك · جوجل آدز · سيو">Meta &middot; TikTok &middot; Google Ads &middot; SEO</span></div>
+        <div class="fact"><span class="k" data-ar="أعلى عائد">Peak ROAS</span><span class="v n" data-ar="٥٣.٠٧ ضعف — نوفمبر وديسمبر ٢٠٢٥">53.07&times; &mdash; Nov&ndash;Dec 2025</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+  .tape{border-bottom:1px solid var(--line);background:var(--ink-2)}
+  .tape .w{display:grid;grid-template-columns:repeat(4,1fr)}
+  .tp{padding:26px clamp(10px,2vw,26px);border-inline-end:1px solid var(--line);transition:background .3s}
+  .tp:last-child{border-inline-end:0}
+  .tp:hover{background:var(--ink-3)}
+  .tp .v{font-family:var(--disp);font-weight:400;font-size:clamp(28px,4.4vw,46px);line-height:1;color:var(--gold);
+         display:block;font-variant-numeric:tabular-nums}
+  html[dir="rtl"] .tp .v{direction:ltr;unicode-bidi:isolate;text-align:right}
+  .tp .k{font-size:9.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);
+         display:block;margin-top:11px}
+  html[dir="rtl"] .tp .k{letter-spacing:0;font-size:12px;font-weight:400}
+  @media (max-width:700px){ .tape .w{grid-template-columns:repeat(2,1fr)}
+    .tp{border-bottom:1px solid var(--line)} .tp:nth-child(2n){border-inline-end:0}
+    .tp:nth-child(n+3){border-bottom:0} }
+</style>
+<section class="tape" aria-label="Headline figures">
+  <div class="w">
+    <div class="tp"><span class="v">53.07&times;</span><span class="k" data-ar="أعلى عائد على الإنفاق">peak return on ad spend</span></div>
+    <div class="tp"><span class="v">6,037</span><span class="k" data-ar="أوردر في ١٧ يوم">orders in 17 days</span></div>
+    <div class="tp"><span class="v">$92.2K</span><span class="k" data-ar="تبرعات من ٨ آلاف إنفاق">raised on $8K of spend</span></div>
+    <div class="tp"><span class="v">3.29M</span><span class="k" data-ar="ريتش عضوي على الصفحة">organic page reach</span></div>
+  </div>
+</section>
+
+<style>
+  .ab{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(26px,5vw,70px)}
+  .ab p{font-size:clamp(15px,1.7vw,17px);color:var(--mut-2);max-width:60ch}
+  .ab p+p{margin-top:16px}
+  .ab p b{color:var(--bone);font-weight:500}
+  .quote{border:1px solid var(--line);background:var(--ink-2);padding:clamp(24px,3.4vw,38px);align-self:start}
+  .quote .q{font-family:var(--disp);font-size:clamp(19px,2.5vw,27px);line-height:1.34;color:var(--bone)}
+  .quote .q em{font-style:italic;color:var(--gold)}
+  html[dir="rtl"] .quote .q{font-family:var(--ar);font-size:clamp(17px,2.2vw,23px)}
+  .quote .src{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+  .tags{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);
+        border:1px solid var(--line);margin-top:30px}
+  .tags span{background:var(--ink);padding:13px 15px;font-size:12px;color:var(--mut-2);transition:.25s}
+  .tags span:hover{background:var(--gold-wash);color:var(--gold-2)}
+  @media (max-width:860px){ .ab{grid-template-columns:1fr} }
+</style>
+<section class="sec" id="about">
+  <div class="w">
+    <div class="sh"><span class="no n">01</span><span class="nm lbl" data-ar="نبذة">About</span><span class="ct" data-ar="أربع سنين">Four years in</span></div>
+    <div class="ab">
+      <div>
+        <h2 class="h2" data-ar="أنا بشتغل على السبب، مش على الزرار">I work on the reason,<br>not the button</h2>
+        <p style="margin-top:22px" data-ar="أي حد يقدر يرفع بدجت. الجزء الصعب إنك تعرف <b>ليه</b> الناس بتقف قبل ما تشتري، وتحل السبب ده في الإعلان نفسه. أغلب الحسابات اللي استلمتها مكنش عندها مشكلة تارجتنج — كان عندها سؤال من العميل محدش ردّ عليه.">Anyone can raise a budget. The hard part is knowing <b>why</b> people stop before they buy, and answering that inside the ad itself. Most accounts I have taken over did not have a targeting problem. They had a question the customer was asking that nobody had answered.</p>
+        <p data-ar="الشغل بيبدأ من قراءة السوق والمنافسين وسلّم الأسعار. وبعدها ميديا بلان كل كامبين فيه مسؤولة عن حاجة واحدة. وبعدها تست منظم مش عشوائي. وفي الآخر سكيلينج وريتنشن.">The work starts with the market, the competitors and the price ladder. Then a media plan where every campaign is responsible for one thing. Then testing that is structured instead of random. Then scaling and retention.</p>
+        <div class="tags">
+          <span data-ar="تحليل السوق">Market analysis</span>
+          <span data-ar="ميديا بلان">Media planning</span>
+          <span data-ar="هيكلة الحسابات">Account structure</span>
+          <span data-ar="استراتيجية الكريتيف">Creative strategy</span>
+          <span data-ar="اختبارات منظمة">Structured testing</span>
+          <span data-ar="فانلز وريتارجتنج">Funnels &amp; retargeting</span>
+          <span data-ar="ريتنشن">Retention</span>
+          <span data-ar="تقارير وقراءة أرقام">Reporting</span>
+        </div>
+      </div>
+      <aside class="quote">
+        <p class="q" data-ar="أحسن مدرّس عرفته هو <em>الشغل نفسه</em>.">The greatest teacher I know is <em>the job itself</em>.</p>
+        <p class="q" style="margin-top:14px;font-size:clamp(16px,2vw,21px);color:var(--mut-2)" data-ar="ميديا باير = بيزنس + ماركتنج + مهارات تقنية.">Media buyer = business + marketing + technical skill.</p>
+        <div class="src"><span class="lbl" data-ar="المبدأ اللي بشتغل بيه">The principle I work by</span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<style>
+  .cl-row{display:grid;grid-template-columns:clamp(98px,11vw,156px) 1fr;gap:clamp(16px,3vw,34px);
+          padding-block:clamp(20px,2.6vw,28px);border-bottom:1px solid var(--line);align-items:start}
+  .cl-row:first-of-type{border-top:1px solid var(--line)}
+  .cl-row .cty{position:sticky;top:78px}
+  .cl-row .cty h3{font-size:clamp(17px,2vw,22px);line-height:1.2}
+  .cl-row .cty span{font-size:11px;letter-spacing:.06em;color:var(--gold);display:block;margin-top:6px;
+                    font-variant-numeric:tabular-nums}
+  html[dir="rtl"] .cl-row .cty span{letter-spacing:0;font-size:12px}
+  .cl-list{display:flex;flex-wrap:wrap;gap:8px}
+  .cl-list>*{border:1px solid var(--line);padding:9px 15px;font-size:13px;color:var(--mut-2);
+             background:var(--ink-2);transition:.25s;white-space:nowrap}
+  .cl-list>span:hover{border-color:var(--line-2);color:var(--bone)}
+  .cl-list button{display:inline-flex;align-items:center;gap:9px;font:inherit;font-size:13px;color:var(--bone);
+                  cursor:pointer;font-family:inherit}
+  .cl-list button i{font-style:normal;color:var(--gold);font-size:15px;line-height:1;opacity:.6;transition:.25s}
+  html[dir="rtl"] .cl-list button i{transform:scaleX(-1)}
+  .cl-list button:hover{border-color:var(--gold);background:var(--gold-wash);color:var(--gold-2)}
+  .cl-list button:hover i{opacity:1;transform:translateX(3px)}
+  html[dir="rtl"] .cl-list button:hover i{transform:scaleX(-1) translateX(3px)}
+  .hint{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--mut);margin-bottom:22px}
+  .hint b{color:var(--gold);font-weight:400;font-size:15px}
+  @media (max-width:620px){ .cl-row{grid-template-columns:1fr;gap:12px} .cl-row .cty{position:static} }
+</style>
+<section class="sec" id="clients">
+  <div class="w">
+    <div class="sh"><span class="no n">02</span><span class="nm lbl" data-ar="العملاء والأسواق">Clients &amp; markets</span><span class="ct n" data-ar="٢٣ براند بالاسم">23 named brands</span></div>
+    <h2 class="h2" data-ar="خمس أسواق، وكل سوق ليه قواعده">Five markets, each with its own rules</h2>
+    <p class="lede" style="margin-bottom:30px" data-ar="الحسابات اللي جنبها السهم تقدر تدوس عليها وتشوف أرقامها وصور الداشبورد بتاعتها.">Accounts with an arrow open with their figures and the dashboards behind them.</p>
+    <p class="hint"><b>&rsaquo;</b><span data-ar="٨ حسابات مفتوحة بالأرقام">8 accounts open with full numbers</span></p>
+
+    <div class="cl-row">
+      <div class="cty"><h3 data-ar="مصر">Egypt</h3><span class="n">11</span></div>
+      <div class="cl-list">
+        <button type="button" data-acc="bagha">Bagha Store<i>&rsaquo;</i></button>
+        <button type="button" data-acc="pubs">Pub&rsquo;s Pizza<i>&rsaquo;</i></button>
+        <button type="button" data-acc="lushelle">Lushelle Clinic<i>&rsaquo;</i></button>
+        <button type="button" data-acc="siwa">Siwa Food<i>&rsaquo;</i></button>
+        <span>Zad Grocery Market</span><span>Sahl Elbarka</span><span>Kersh Keepers</span>
+        <span>Brew &amp; Chew</span><span>Gaballa Stores</span><span>Eleman Travel</span><span>Trekka</span>
+      </div>
+    </div>
+    <div class="cl-row">
+      <div class="cty"><h3 data-ar="السعودية">Saudi Arabia</h3><span class="n">5</span></div>
+      <div class="cl-list">
+        <button type="button" data-acc="ladun">Ladun &mdash; bakhoor<i>&rsaquo;</i></button>
+        <button type="button" data-acc="flowlife">FlowLife &mdash; spa<i>&rsaquo;</i></button>
+        <button type="button" data-acc="humus">Humus Refi<i>&rsaquo;</i></button>
+        <span>Binmady water filters</span><span>TrendHouse</span>
+      </div>
+    </div>
+    <div class="cl-row">
+      <div class="cty"><h3 data-ar="أمريكا">United States</h3><span class="n">3</span></div>
+      <div class="cl-list">
+        <button type="button" data-acc="africa">Africa Relief<i>&rsaquo;</i></button>
+        <span>Fayrouz Pediatric Clinic</span><span>Precision Accounting Intl</span>
+      </div>
+    </div>
+    <div class="cl-row">
+      <div class="cty"><h3 data-ar="الإمارات">UAE</h3><span class="n">3</span></div>
+      <div class="cl-list"><span>Hadoota Masrya</span><span>My Dandra</span><span>Olive &amp; Foam</span></div>
+    </div>
+    <div class="cl-row">
+      <div class="cty"><h3 data-ar="قطر">Qatar</h3><span class="n">1</span></div>
+      <div class="cl-list"><span>Viva Sport Wear</span></div>
+    </div>
+    <div class="cl-row">
+      <div class="cty"><h3 data-ar="القطاعات">Sectors</h3><span class="n">11</span></div>
+      <div class="cl-list">
+        <span data-ar="مطاعم وأغذية">Restaurants &amp; F&amp;B</span><span data-ar="عيادات">Clinics</span>
+        <span data-ar="إي كوميرس">E-commerce</span><span data-ar="إضاءة وخدمات سيارات">Automotive lighting</span>
+        <span data-ar="جمعيات خيرية">Nonprofits</span><span data-ar="كورسات طبية">Medical training</span>
+        <span data-ar="أندية رياضية">Sports clubs</span><span data-ar="حضانات">Preschools</span>
+        <span data-ar="ملابس رياضية">Sportswear</span><span data-ar="ملاهي">Amusement parks</span>
+        <span data-ar="أزياء وسفر">Fashion &amp; travel</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .ticker{border-bottom:1px solid var(--line);background:var(--ink-2);overflow:hidden;padding-block:16px;
+          -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+          mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+  .tk-track{display:flex;width:max-content;animation:slide 52s linear infinite}
+  .ticker:hover .tk-track{animation-play-state:paused}
+  .tk-row{display:flex;align-items:center;flex:none}
+  .tk-row span{font-family:var(--disp);font-size:clamp(14px,1.8vw,19px);color:#67645D;
+               padding-inline:clamp(12px,1.9vw,22px);white-space:nowrap;transition:color .25s}
+  .tk-row span:hover{color:var(--gold)}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){ .ticker{-webkit-mask-image:none;mask-image:none;overflow-x:auto}
+    .tk-track{animation:none} }
+</style>
+<section class="ticker" aria-label="Clients"><div class="tk-track" id="ticker"></div></section>
+
+<style>
+  .case{padding-top:clamp(36px,5vw,62px);margin-top:clamp(40px,5.6vw,70px);border-top:1px solid var(--line)}
+  .case:first-of-type{border-top:0;margin-top:clamp(22px,3vw,34px);padding-top:0}
+  .case-hd{display:grid;grid-template-columns:var(--rail) 1fr;gap:clamp(16px,3vw,34px);align-items:start}
+  .case-hd .no{font-family:var(--disp);font-size:clamp(34px,5.2vw,60px);line-height:.8;color:var(--gold-dim);
+               font-variant-numeric:tabular-nums;transition:color .5s}
+  .case:hover .case-hd .no{color:rgba(201,162,39,.52)}
+  .case-hd h3{font-size:clamp(23px,3.4vw,38px);line-height:1.12;max-width:19ch;margin-top:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+  .chips span{border:1px solid var(--line);padding:6px 12px;font-size:10.5px;font-weight:600;letter-spacing:.14em;
+              text-transform:uppercase;color:var(--mut)}
+  html[dir="rtl"] .chips span{letter-spacing:0;font-size:12px;font-weight:400;text-transform:none}
+  .case-grid{display:grid;grid-template-columns:var(--rail) 1fr minmax(260px,.62fr);
+             gap:clamp(16px,3vw,34px);margin-top:clamp(24px,3.4vw,40px);align-items:start}
+  .case-grid .spacer{display:block}
+  .beat+.beat{margin-top:26px}
+  .beat .bk{display:block;margin-bottom:10px}
+  .beat p{font-size:clamp(14.6px,1.62vw,16.2px);color:var(--mut-2);max-width:60ch}
+  .beat p+p{margin-top:11px}
+  .beat b{color:var(--bone);font-weight:500}
+  .beat em{font-style:italic;color:var(--gold-2)}
+  .beat ul{margin:11px 0 0;padding:0;list-style:none}
+  .beat li{position:relative;padding-inline-start:18px;margin-bottom:10px;color:var(--mut-2);
+           font-size:clamp(14.4px,1.6vw,15.8px);max-width:58ch;transition:color .22s}
+  .beat li:hover{color:var(--bone)}
+  .beat li::before{content:"";position:absolute;inset-inline-start:0;top:.72em;width:8px;height:1px;background:var(--gold)}
+  .learn{margin-top:26px;border:1px solid var(--gold-dim);background:var(--gold-wash);padding:20px 22px;transition:.35s}
+  .learn:hover{border-color:rgba(201,162,39,.5);background:rgba(201,162,39,.08)}
+  .learn p{font-family:var(--disp);font-size:clamp(16.5px,2.05vw,21px);line-height:1.38;color:var(--bone);margin-top:9px}
+  html[dir="rtl"] .learn p{font-family:var(--ar);font-size:clamp(15.5px,1.9vw,18.5px)}
+
+  .rail{border:1px solid var(--line);background:var(--ink-2);position:sticky;top:78px;transition:border-color .35s}
+  .rail:hover{border-color:rgba(201,162,39,.3)}
+  .rail-h{padding:13px 17px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}
+  .rail-h .r{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+  html[dir="rtl"] .rail-h .r{letter-spacing:0;font-size:12px}
+  .cells{display:grid;grid-template-columns:repeat(2,1fr)}
+  .cell{padding:17px;border-inline-end:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .28s}
+  .cell:hover{background:var(--ink-3)}
+  .cell:nth-child(2n){border-inline-end:0}
+  .cell .v{font-family:var(--disp);font-size:clamp(21px,2.7vw,28px);line-height:1;color:var(--bone);display:block;
+           font-variant-numeric:tabular-nums}
+  html[dir="rtl"] .cell .v{direction:ltr;unicode-bidi:isolate;text-align:right}
+  .cell.hi .v{color:var(--gold)}
+  .cell .k{font-size:9.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--mut);
+           display:block;margin-top:9px}
+  html[dir="rtl"] .cell .k{letter-spacing:0;font-size:11.5px;font-weight:400}
+  .tbl{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
+  caption{text-align:start;padding:13px 17px 6px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+  html[dir="rtl"] caption{letter-spacing:0;font-size:12px}
+  th{text-align:start;font-weight:600;color:var(--gold);padding:8px 11px;border-bottom:1px solid var(--line);
+     font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+  td{padding:9px 11px;color:var(--mut-2);border-bottom:1px solid rgba(35,35,38,.7);white-space:nowrap}
+  tbody tr{transition:background .22s}
+  tbody tr:hover{background:var(--gold-wash)}
+  tr:last-child td{border-bottom:0}
+  td:first-child{color:var(--bone)}
+  html[dir="rtl"] td:not(:first-child),html[dir="rtl"] th:not(:first-child){direction:ltr;unicode-bidi:isolate;text-align:right}
+  .rail-note{padding:12px 17px;border-top:1px solid var(--line);font-size:11.5px;color:var(--mut)}
+
+  .shots{display:grid;grid-template-columns:var(--rail) 1fr;gap:clamp(16px,3vw,34px);margin-top:clamp(26px,3.6vw,42px)}
+  .shots-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+  figure{margin:0;border:1px solid var(--line);background:var(--ink-2);cursor:zoom-in;transition:.3s;overflow:hidden}
+  figure:hover{border-color:var(--gold);transform:translateY(-3px)}
+  figure img{width:100%;height:auto;opacity:.92;transition:opacity .3s}
+  figure:hover img{opacity:1}
+  figcaption{padding:11px 13px;font-size:11.5px;color:var(--mut);border-top:1px solid var(--line);line-height:1.55}
+  figcaption b{color:var(--gold);font-weight:600;display:block;font-size:9.5px;letter-spacing:.16em;
+               text-transform:uppercase;margin-bottom:5px}
+  html[dir="rtl"] figcaption b{letter-spacing:0;font-size:11.5px;font-weight:500}
+  @media (max-width:980px){ .case-grid{grid-template-columns:var(--rail) 1fr} .rail{position:static;grid-column:2} }
+  @media (max-width:620px){ .case-hd,.case-grid,.shots{grid-template-columns:1fr}
+    .case-grid .spacer,.shots .spacer{display:none} .rail{grid-column:auto} }
+</style>
+<section class="sec" id="work">
+  <div class="w">
+    <div class="sh"><span class="no n">03</span><span class="nm lbl" data-ar="الحملات">Case files</span><span class="ct n" data-ar="٤ حسابات">4 accounts</span></div>
+    <h2 class="h2" style="max-width:22ch" data-ar="أربع حملات، وكل واحدة فيها اللحظة اللي اتغيّر فيها كل حاجة">Four campaigns, each with the moment everything turned</h2>
+    <p class="lede" data-ar="الأرقام دي من الحسابات نفسها، وصور الداشبورد تحت كل حالة.">These numbers come straight from the accounts, with the dashboards under each case.</p>
+
+    <!-- CASE 01 -->
+    <article class="case">
+      <div class="case-hd">
+        <span class="no n">01</span>
+        <div>
+          <p class="lbl" data-ar="باغة ستور · مصر · ميتا">Bagha Store &mdash; Egypt &mdash; Meta</p>
+          <h3 data-ar="المحل اللي كسب الحجة على سعره">The headlight shop that won the argument about its own price</h3>
+          <div class="chips"><span data-ar="خدمات سيارات">Automotive</span><span data-ar="رسايل">Messaging</span>
+            <span data-ar="٦ فروع">6 branches</span><span class="n" data-ar="+١٠٠٬٠٠٠ عميل">100,000+ customers</span></div>
+        </div>
+      </div>
+      <div class="case-grid">
+        <span class="spacer"></span>
+        <div>
+          <div class="beat"><span class="bk lbl" data-ar="مين هما">Who they are</span>
+            <p data-ar="باغة ستور بدأت ورشة واحدة سنة ٢٠١٧ وبقت الاسم الأول في مصر في صبّ وتركيب باغات العربيات. النهاردة ٦ فروع بين القاهرة والإسكندرية ودمنهور والقليوبية والسويس، وأكتر من <b>١٠٠٬٠٠٠ عميل</b>. عندهم أجهزة مش موجودة عند حد تاني، وده السبب الحقيقي في فرق السعر.">Bagha Store started as a single repair shop in 2017 and became the first name in Egypt for casting and fitting car headlights. Six branches across Cairo, Alexandria, Damanhour, Qalyubia and Suez, and more than <b>100,000 customers</b>. They own equipment nobody else in the market has, which is the real reason their price is different.</p></div>
+          <div class="beat"><span class="bk lbl" data-ar="العقدة">Where it was stuck</span>
+            <ul>
+              <li data-ar="<b>السعر.</b> منافس بيصبّ بـ ٤٠٠ أو ٥٠٠ جنيه. متوسط باغة ٣٥٠٠. كل محادثة كانت بتموت عند الرقم ده."><b>Price.</b> A competitor casts for 400 to 500 EGP. Bagha averages 3,500. Every conversation died on that number.</li>
+              <li data-ar="<b>خدمة العملاء.</b> صاحب المحل بيرد بنفسه على كل رسالة، من غير مهارات بيع ومن غير فانل ريتارجتنج. الليدز بتدخل وتتسرّب."><b>Customer service.</b> The owner answered every message himself, with no sales training and no retargeting funnel. Leads came in and leaked back out.</li>
+              <li data-ar="<b>الطاقة الاستيعابية.</b> العميل عايز عربيته تخلص النهاردة، ووقت الانتظار كان بيوديه للمحل الرخيص."><b>Capacity.</b> Customers wanted the car finished the same day, and the waiting list handed them to the cheap shop.</li>
+              <li data-ar="<b>البدجت.</b> صغير على إنه يعمل تست وريتارجتنج وأوديانس جديدة في نفس الوقت."><b>Budget.</b> Too small to test, retarget and open new audiences at the same time.</li>
+            </ul></div>
+          <div class="beat"><span class="bk lbl" data-ar="اللي اتغيّر">What changed</span>
+            <p data-ar="بطّلنا ندافع عن السعر وبدأنا نبيع الضمان: <b>٥ سنين ضد تغيّر اللون والتشويش ودخول المياه</b>، وسنتين على التركيب. الإعلان مبقاش بيبيع فانوس — بقى بيبيع ٥ سنين إنك متفكرش فيه.">We stopped defending the price and started selling the guarantee: <b>five years against colour change, fogging and water leakage</b>, two years on the fitting. The ad was no longer selling a headlight. It was selling five years of not thinking about it.</p>
+            <ul>
+              <li data-ar="حوّلنا الاعتراض نفسه لكريتيف: بوست بصوت العميل — <em>انتوا جشعين، فلان بيصبّ بـ ٥٠٠</em> — وبعدها مقارنة كواليتي وجهًا لوجه. طلع أعلى ريتش في الحساب كله.">Turned the objection into the creative: a post in the customer&rsquo;s own voice &mdash; <em>you are greedy, that other guy casts for 500</em> &mdash; then the two results side by side. Highest-reach creative in the account.</li>
+              <li data-ar="عيّنا مودريتور وريسبشن عشان كل مرحلة في الفانل يكون فيها حد بيرد. نسبة البيع زادت من غير ما نزوّد جنيه.">Hired a moderator and a receptionist so every funnel stage had a human in it. The sales rate rose without adding a pound to the spend.</li>
+              <li data-ar="رشّحنا ٣ فروع جديدة وفنيين أكتر عشان وقت الانتظار يقل.">Recommended three more branches and more technicians to cut the waiting time.</li>
+              <li data-ar="البدجت: مرفعناهوش بالكلام. شغّلنا الإعلانات باستمرار وريناه النتيجة، وهو اللي رفع.">Budget: we did not argue for it. We kept the ads running, showed the results, and he raised it himself.</li>
+            </ul></div>
+          <div class="learn"><span class="bk lbl" data-ar="الخلاصة">What it taught me</span>
+            <p data-ar="السعر العالي مش اعتراض — ده سؤال محدش ردّ عليه.">A high price is not an objection. It is a question nobody answered.</p></div>
+        </div>
+        <aside class="rail">
+          <div class="rail-h"><span class="lbl" data-ar="النتايج">Results</span><span class="r" data-ar="ميتا · رسايل">Meta &middot; messaging</span></div>
+          <div class="cells">
+            <div class="cell hi"><span class="v">122&times;</span><span class="k" data-ar="أعلى عائد">best flight ROAS</span></div>
+            <div class="cell"><span class="v">10.44%</span><span class="k" data-ar="أعلى CTR">best CTR</span></div>
+            <div class="cell"><span class="v">0.97</span><span class="k" data-ar="جنيه للرسالة">EGP per message</span></div>
+            <div class="cell"><span class="v">2,800</span><span class="k" data-ar="جنيه بدجت شهري">EGP monthly budget</span></div>
+          </div>
+          <div class="tbl"><table>
+            <caption data-ar="ثلاث دفعات إعلانية">Three flights</caption>
+            <thead><tr><th data-ar="المناطق">Cities</th><th data-ar="ريتش">Reach</th><th>CTR</th>
+              <th data-ar="إنفاق">Spend</th><th data-ar="مبيعات">Sales</th><th>ROAS</th></tr></thead>
+            <tbody>
+              <tr><td data-ar="السويس · إسك · القاهرة">Suez &middot; Alex &middot; Cairo</td><td>95,008</td><td>10.44%</td><td>1,475</td><td>180,000</td><td style="color:var(--gold)">122&times;</td></tr>
+              <tr><td data-ar="القاهرة · إسكندرية">Cairo &middot; Alexandria</td><td>126,816</td><td>6.88%</td><td>2,228</td><td>210,000</td><td style="color:var(--gold)">94&times;</td></tr>
+              <tr><td data-ar="القاهرة">Cairo</td><td>35,776</td><td>8.03%</td><td>443</td><td>55,796</td><td style="color:var(--gold)">94&times;</td></tr>
+            </tbody></table></div>
+          <p class="rail-note" data-ar="بالجنيه المصري. أعلى كريتيف وصل ٢١٩٫٤ ألف ريتش و ١٧٬٢٣٦ كليك.">All figures in EGP. Top creative reached 219.4K with 17,236 clicks.</p>
+        </aside>
+      </div>
+      <div class="shots">
+        <span class="spacer"></span>
+        <div class="shots-in">
+          <figure data-img="img/bagha-camp-1.webp" data-cap="1,521 conversations started at $0.0314 each">
+            <img src="img/bagha-camp-1.webp" alt="Meta campaign result: 1,521 conversations at $0.0314 each" loading="lazy">
+            <figcaption><b data-ar="إعلان باغة ١٥–٢٧">Bagha ad, 15&ndash;27</b><span class="n" data-ar="١٬٥٢١ محادثة بتكلفة ٠٫٠٣١٤ دولار للمحادثة">1,521 conversations at $0.0314 each</span></figcaption>
+          </figure>
+          <figure data-img="img/bagha-camp-2.webp" data-cap="1,365 conversations at $0.0528 each on $72.11">
+            <img src="img/bagha-camp-2.webp" alt="Meta campaign result: 1,365 conversations at $0.0528 each" loading="lazy">
+            <figcaption><b data-ar="حملة أغسطس">August flight</b><span class="n" data-ar="١٬٣٦٥ محادثة بـ ٠٫٠٥٢٨ دولار، إنفاق ٧٢٫١١ دولار">1,365 conversations at $0.0528, $72.11 spent</span></figcaption>
+          </figure>
+          <figure data-img="img/bagha-camp-3.webp" data-cap="New Cairo branch: 448 conversations at $0.0428 each">
+            <img src="img/bagha-camp-3.webp" alt="Meta campaign result for the New Cairo branch: 448 conversations" loading="lazy">
+            <figcaption><b data-ar="فرع التجمع الخامس">New Cairo branch</b><span class="n" data-ar="٤٤٨ محادثة بـ ٠٫٠٤٢٨ دولار">448 conversations at $0.0428 each</span></figcaption>
+          </figure>
+          <figure data-img="img/bagha-ad-3.webp" data-cap="One of the creatives behind the account">
+            <img src="img/bagha-ad-3.webp" alt="Bagha Store ad creative" loading="lazy">
+            <figcaption><b data-ar="الكريتيف">The creative</b><span data-ar="واحد من الإعلانات اللي شغّالة في الحساب">One of the ads running in the account</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- CASE 02 -->
+    <article class="case">
+      <div class="case-hd">
+        <span class="no n">02</span>
+        <div>
+          <p class="lbl" data-ar="لدن للعود · السعودية · تيك توك">Ladun &mdash; Saudi Arabia &mdash; TikTok</p>
+          <h3 data-ar="سبعتاشر يوم عشان نلاقي العرض الوحيد اللي شغّال">Seventeen days to find the one offer that actually worked</h3>
+          <div class="chips"><span data-ar="عود وبخور">Oud &amp; bakhoor</span><span data-ar="إي كوميرس">E-commerce</span>
+            <span data-ar="منصة سلة">Salla</span><span class="n" data-ar="١٧ يوم">17 days</span></div>
+        </div>
+      </div>
+      <div class="case-grid">
+        <span class="spacer"></span>
+        <div>
+          <div class="beat"><span class="bk lbl" data-ar="مين هما">Who they are</span>
+            <p data-ar="لدن متجر سعودي أونلاين متخصص في العود والبخور، شغال على منصة سلة، وتيك توك هو قناة النمو الأساسية.">Ladun is a Saudi online store specialising in incense sticks and bakhoor, running on Salla, with TikTok as its main growth channel.</p></div>
+          <div class="beat"><span class="bk lbl" data-ar="العقدة">Where it was stuck</span>
+            <p data-ar="الموقع كان بيسرّب في <b>كل</b> مرحلة من الفانل، مش مرحلة واحدة. وفوق ده كان في عروض كتير شغالة مع بعض، <b>ومحدش يعرف أنهي عرض اللي شايل المبيعات</b>. أي زيادة بدجت في الحالة دي كانت هتبقى مقامرة.">The site leaked at <b>every</b> stage of the funnel, not one weak step. On top of that several offers ran at once and <b>nobody could tell which one was carrying the revenue</b>. Raising the budget in that state would have been a gamble.</p></div>
+          <div class="beat"><span class="bk lbl" data-ar="اللي اتغيّر">What changed</span>
+            <p data-ar="المنصة سلة، يعني التعديلات اللي كنا عايزينها في الموقع مكنتش متاحة. فبدل ما نقف مستنيين، <b>خلّينا العرض هو اللي يشيل حمل الموقع</b>.">The platform was Salla, so the site fixes we wanted were not available. Instead of waiting, <b>we made the offer carry the weight the website could not</b>.</p>
+            <ul>
+              <li data-ar="عزلنا العروض وشغّلناهم ضد بعض لحد ما واحد طلع قدّام بفرق واضح مش بيحتمل التأويل.">Isolated the offers and ran them against each other until one pulled clear by a margin not open to interpretation.</li>
+              <li data-ar="وقفنا الباقي وحطينا البدجت كله ورا الفايز.">Killed the rest and put the entire budget behind the winner.</li>
+              <li data-ar="سكيلنا عليه ١٧ يوم ورا بعض من غير ما نلمس البنية، عشان مفيش حاجة تعمل ريسِت للتعلّم.">Scaled it for seventeen straight days without touching the structure, so nothing reset the learning.</li>
+            </ul></div>
+          <div class="learn"><span class="bk lbl" data-ar="الخلاصة">What it taught me</span>
+            <p data-ar="لو مش قادر تصلّح الأرضية، خلّي العرض هو اللي يشيل.">If you cannot fix the floor, make the offer carry the weight.</p></div>
+        </div>
+        <aside class="rail">
+          <div class="rail-h"><span class="lbl" data-ar="النتايج">Results</span><span class="r n" data-ar="١٧ يوم">17 days</span></div>
+          <div class="cells">
+            <div class="cell hi"><span class="v">6,037</span><span class="k" data-ar="أوردر">orders</span></div>
+            <div class="cell"><span class="v">7.10&times;</span><span class="k" data-ar="عائد على الإنفاق">return on ad spend</span></div>
+            <div class="cell"><span class="v">23.87</span><span class="k" data-ar="ريال للأوردر">SAR cost per order</span></div>
+            <div class="cell"><span class="v">144.1K</span><span class="k" data-ar="ريال إنفاق">SAR spent</span></div>
+          </div>
+          <p class="rail-note" data-ar="إجمالي الإنفاق ١٤٤٬١٢٦٫٨٥ ريال على تيك توك، كله ورا عرض واحد بعد ما ثبت إنه الفايز.">Total spend 144,126.85 SAR on TikTok, all behind one offer once it proved itself.</p>
+        </aside>
+      </div>
+      <div class="shots">
+        <span class="spacer"></span>
+        <div class="shots-in">
+          <figure data-img="img/ladun-orders.webp" data-cap="The order log behind the 6,037 orders">
+            <img src="img/ladun-orders.webp" alt="Ladun store order log" loading="lazy">
+            <figcaption><b data-ar="سجل الأوردرات">Order log</b><span data-ar="الأوردرات اللي ورا الـ ٦٬٠٣٧">The orders behind the 6,037</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- CASE 03 -->
+    <article class="case">
+      <div class="case-hd">
+        <span class="no n">03</span>
+        <div>
+          <p class="lbl" data-ar="أفريكا ريليف · أمريكا · ميتا وجوجل وسيو">Africa Relief &mdash; USA &mdash; Meta, Google &amp; SEO</p>
+          <h3 data-ar="تمن تلاف دولار داخل. اتنين وتسعين ألف خارج.">Eight thousand dollars in. Ninety-two thousand out.</h3>
+          <div class="chips"><span data-ar="جمعية خيرية">Nonprofit</span><span data-ar="نيو جيرسي">New Jersey</span>
+            <span data-ar="تبرعات">Donations</span></div>
+        </div>
+      </div>
+      <div class="case-grid">
+        <span class="spacer"></span>
+        <div>
+          <div class="beat"><span class="bk lbl" data-ar="مين هما">Who they are</span>
+            <p data-ar="جمعية خيرية أمريكية في نيو جيرسي، بتجمع تبرعات لبناء مجتمعات جديدة في دول أفريقية فقيرة. خلفيتها إسلامية ومجلس إدارتها عربي، وبتنافس أسماء خيرية كل بيت أمريكي يعرفها.">A US nonprofit in New Jersey, collecting donations to help poor African countries and build new communities. Islamic background, Arab board, competing against charity names every American household already knows.</p></div>
+          <div class="beat"><span class="bk lbl" data-ar="العقدة">Where it was stuck</span>
+            <ul>
+              <li data-ar="التبرعات كلها جاية من المتابعين الحاليين بس — مفيش دم جديد داخل.">Donations only ever came from existing followers. No new blood was coming in.</li>
+              <li data-ar="اسمهم مش موجود وسط المنافسين الكبار، فمحدش بيدوّر عليهم أصلاً.">They were invisible next to the big names, so nobody was searching for them.</li>
+              <li data-ar="التضخم في أمريكا خلّى الناس بتصرف على احتياجاتها الأساسية، والتبرع بقى آخر حاجة في القايمة.">US inflation had people spending on basic needs, which pushed giving to the bottom of the list.</li>
+            </ul></div>
+          <div class="beat"><span class="bk lbl" data-ar="اللي اتغيّر">What changed</span>
+            <ul>
+              <li data-ar="<b>تلات قنوات وتلات وظايف.</b> سيو للنية، جوجل آدز للالتقاط، وميتا للـ awareness على أوسع شريحة مجدية."><b>Three channels, three jobs.</b> SEO for intent, Google Ads to capture it, Meta for awareness across the widest viable audience.</li>
+              <li data-ar="<b>باكدچات سنوية</b> بدل التبرع مرة واحدة، عشان الكاش فلو يبقى متوقع."><b>Annual packages</b> instead of one-off gifts, so the cashflow became predictable.</li>
+              <li data-ar="<b>ثقة بالاستعارة.</b> شراكات مع باي بال و Islamic Relief عشان اسم كبير يقف جنب اسمهم."><b>Borrowed trust.</b> Partnerships with PayPal and Islamic Relief, so a big name stood next to theirs.</li>
+              <li data-ar="<b>الشفافية بقت هي الكريتيف.</b> مشاريع بالاسم، قصص متبرعين، وتأثير التبرع على مكان محدد."><b>Transparency became the creative.</b> Named projects, donor stories, and the effect of a gift on a specific place.</li>
+              <li data-ar="<b>وأقوى زاوية:</b> إعادة توجيه الكرم — الكوبي سأل المتبرع يقارن فلوسه رايحة فين: إنفلونسرز ويوتيوبرز بيعيشوا حياة فاخرة، ولا أكل وميّة وتعليم."><b>And the sharpest angle:</b> redirect the generosity. The copy asked donors to compare where their money already goes &mdash; influencers and YouTubers living a luxury lifestyle, against food, water and education.</li>
+            </ul></div>
+          <div class="learn"><span class="bk lbl" data-ar="الخلاصة">What it taught me</span>
+            <p data-ar="المتبرع مش محتاج حد يقنعه إنه يدّي. محتاج حد يقنعه يدّي لمين.">A donor does not need convincing to give. They need convincing where to give.</p></div>
+        </div>
+        <aside class="rail">
+          <div class="rail-h"><span class="lbl" data-ar="النتايج">Results</span><span class="r" data-ar="تبرعات">Donations</span></div>
+          <div class="cells">
+            <div class="cell hi"><span class="v">$92.2K</span><span class="k" data-ar="قيمة التبرعات">raised</span></div>
+            <div class="cell"><span class="v">11.4&times;</span><span class="k" data-ar="عائد على الإنفاق">return on ad spend</span></div>
+            <div class="cell"><span class="v">23.35%</span><span class="k" data-ar="نسبة التحويل">conversion rate</span></div>
+            <div class="cell"><span class="v">$17.40</span><span class="k" data-ar="تكلفة التبرع">per donation</span></div>
+          </div>
+          <p class="rail-note" data-ar="٤٦١ تبرع مقابل إنفاق إعلاني ٨٬٠٢٠ دولار.">461 donations against $8,020 of ad spend.</p>
+        </aside>
+      </div>
+      <div class="shots">
+        <span class="spacer"></span>
+        <div class="shots-in">
+          <figure data-img="img/africa-ads.webp" data-cap="1.84K clicks, $92.2K conversion value on $8.02K cost">
+            <img src="img/africa-ads.webp" alt="Google Ads dashboard: 1.84K clicks, $92.2K conversion value, $8.02K cost" loading="lazy">
+            <figcaption><b data-ar="جوجل آدز">Google Ads</b><span class="n" data-ar="١٫٨٤ ألف كليك · قيمة تحويل ٩٢٫٢ ألف دولار · تكلفة ٨٫٠٢ ألف">1.84K clicks &middot; $92.2K conv. value &middot; $8.02K cost</span></figcaption>
+          </figure>
+          <figure data-img="img/africa-creative.webp" data-cap="The ad that asked donors where their generosity already goes">
+            <img src="img/africa-creative.webp" alt="Instagram ad creative asking who deserves your donations" loading="lazy">
+            <figcaption><b data-ar="الكريتيف">The creative</b><span data-ar="الإعلان اللي سأل المتبرع فلوسه رايحة فين">The ad that asked donors where their money already goes</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- CASE 04 -->
+    <article class="case">
+      <div class="case-hd">
+        <span class="no n">04</span>
+        <div>
+          <p class="lbl" data-ar="متجر أجهزة منزلية · ميتا · نوفمبر وديسمبر ٢٠٢٥">Home electronics retailer &mdash; Meta &mdash; Nov&ndash;Dec 2025</p>
+          <h3 data-ar="شهرين، والفلوس رجعت ٥٣ ضعف">Two months, and the money came back fifty-three times over</h3>
+          <div class="chips"><span data-ar="إي كوميرس">E-commerce</span><span data-ar="شوبيفاي">Shopify</span>
+            <span data-ar="ذروة الموسم">Peak season</span></div>
+        </div>
+      </div>
+      <div class="case-grid">
+        <span class="spacer"></span>
+        <div>
+          <div class="beat"><span class="bk lbl" data-ar="الموقف">The setup</span>
+            <p data-ar="نوفمبر وديسمبر هما الشهرين اللي بيحددوا سنة أي متجر أجهزة منزلية. الحساب كان لازم يشتغل بأقصى طاقته في نافذة ضيقة، من غير ما الكريتيف يحرق نفسه في النص.">November and December decide the year for any home electronics retailer. The account had to run at full stretch inside a narrow window, without the creative burning out halfway through it.</p></div>
+          <div class="beat"><span class="bk lbl" data-ar="اللي عملناه">What we did</span>
+            <p data-ar="الحملة كلها على ميتا، متبنية قبل الموسم بوقت كافي عشان التست يخلص قبل ما أسعار المزاد تطلع. لما المنافسين بدأوا يعملوا تست، إحنا كنا بنسكيل حاجة مثبتة من الأسابيع الهادية.">The campaign ran entirely on Meta, built far enough ahead that testing finished <b>before</b> auction prices climbed. By the time competitors started testing, we were scaling what had already been proven in the quiet weeks.</p></div>
+          <div class="beat"><span class="bk lbl" data-ar="الجزء الصريح في التقرير">The honest part of the report</span>
+            <p data-ar="رغم العائد ده، أكبر مكسب فاضل مكانش جوه حساب الإعلانات. قلنا للعميل بوضوح إن <b>الموقع على شوبيفاي محتاج شغل سيو</b>، عشان جزء من الترافيك ييجي ببلاش بدل ما يتدفع فيه كل مرة. ترشيح شغل مش بيعدّي من حسابي جزء من الشغلانة — عائد ٥٣ ضعف معتمد بالكامل على ترافيك مدفوع ده ربع قوي، مش بيزنس قوي.">Even with that return, the biggest gain left was not inside the ad account. We told the client plainly that <b>the Shopify store needed SEO work</b>, so a share of the traffic would arrive free instead of being paid for every time. Recommending work that does not run through my ad account is part of the job: a 53&times; return that depends entirely on paid traffic is a strong quarter, not a strong business.</p></div>
+          <div class="learn"><span class="bk lbl" data-ar="الخلاصة">What it taught me</span>
+            <p data-ar="الموسم بيكافئ اللي جهّز في الشهور الهادية، مش اللي صحي يوم ١ نوفمبر.">Peak season rewards whoever prepared during the quiet months, not whoever woke up on the first of November.</p></div>
+        </div>
+        <aside class="rail">
+          <div class="rail-h"><span class="lbl" data-ar="النتايج">Results</span><span class="r" data-ar="شهرين">Two months</span></div>
+          <div class="cells">
+            <div class="cell hi"><span class="v">53.07&times;</span><span class="k" data-ar="عائد على الإنفاق">return on ad spend</span></div>
+            <div class="cell"><span class="v">6.78M</span><span class="k" data-ar="إجمالي العائد">total return</span></div>
+            <div class="cell"><span class="v">127.7K</span><span class="k" data-ar="إجمالي الإنفاق">total spend</span></div>
+            <div class="cell"><span class="v">2</span><span class="k" data-ar="شهور">months</span></div>
+          </div>
+          <p class="rail-note" data-ar="إنفاق ١٢٧٬٧٠١ وعائد ٦٬٧٧٧٬٤٣٨ خلال نوفمبر وديسمبر ٢٠٢٥.">127,701 spent against 6,777,438 returned across November and December 2025.</p>
+        </aside>
+      </div>
+      <div class="shots">
+        <span class="spacer"></span>
+        <div class="shots-in">
+          <figure data-img="img/electronics-ads.webp" data-cap="The Meta campaigns behind the 53.07x return">
+            <img src="img/electronics-ads.webp" alt="Meta Ads Manager campaign table" loading="lazy">
+            <figcaption><b data-ar="ميتا آدز مانجر">Meta Ads Manager</b><span data-ar="الحملات اللي ورا الـ ٥٣٫٠٧ ضعف">The campaigns behind the 53.07&times;</span></figcaption>
+          </figure>
+          <figure data-img="img/electronics-store.webp" data-cap="Store analytics: 528K sessions, EGP 14.9M sales, 769 orders">
+            <img src="img/electronics-store.webp" alt="Store analytics showing sessions, total sales, orders and conversion rate" loading="lazy">
+            <figcaption><b data-ar="تحليلات المتجر">Store analytics</b><span class="n" data-ar="٥٢٨ ألف زيارة · ١٤٫٩ مليون جنيه مبيعات · ٧٦٩ أوردر">528K sessions &middot; EGP 14.9M sales &middot; 769 orders</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+  .pf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:14px}
+  .pf-note{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mut);max-width:70ch}
+</style>
+<section class="sec" id="proof">
+  <div class="w">
+    <div class="sh"><span class="no n">04</span><span class="nm lbl" data-ar="الإثبات">Proof</span><span class="ct n" data-ar="١٠ لقطات داشبورد">10 dashboards</span></div>
+    <h2 class="h2" style="max-width:21ch" data-ar="الداشبورد زي ما هو، من غير تجميل">The dashboards themselves, untouched</h2>
+    <p class="lede" style="margin-bottom:34px" data-ar="لقطات من Ads Manager وتيك توك وجوجل آدز ومنصات المتاجر. دوس على أي صورة تكبر.">Screenshots from Ads Manager, TikTok, Google Ads and store back-ends. Click any image to enlarge.</p>
+    <div class="pf-grid">
+      <figure data-img="img/fb-insights.webp" data-cap="Facebook Page insights, Nov 2020 to Dec 2024: 46,315 page likes, 3.29M post reach, 314.4K page visits">
+        <img src="img/fb-insights.webp" alt="Facebook Page insights dashboard" loading="lazy">
+        <figcaption><b data-ar="إنسايتس الصفحة · ٢٠٢٠–٢٠٢٤">Page insights &middot; 2020&ndash;2024</b><span class="n" data-ar="٤٦٬٣١٥ لايك · ٣٫٢٩ مليون ريتش · ٣١٤٫٤ ألف زيارة">46,315 likes &middot; 3.29M reach &middot; 314.4K visits</span></figcaption>
+      </figure>
+      <figure data-img="img/clinic-ads.webp" data-cap="Beauty clinic messaging campaigns in Meta Ads Manager">
+        <img src="img/clinic-ads.webp" alt="Meta Ads Manager table for a beauty clinic" loading="lazy">
+        <figcaption><b data-ar="عيادة تجميل · رسايل">Beauty clinic &middot; messaging</b><span class="n" data-ar="إنفاق ٤٥ ألف شهريًا بعائد ٢٨٫٨ ضعف">45K monthly spend at 28.8&times;</span></figcaption>
+      </figure>
+      <figure data-img="img/pizza-ads.webp" data-cap="Pizza messaging campaigns: target ROAS 20, achieved 33">
+        <img src="img/pizza-ads.webp" alt="Meta Ads Manager table for pizza messaging campaigns" loading="lazy">
+        <figcaption><b data-ar="بيتزا · رسايل">Pizza &middot; messaging</b><span class="n" data-ar="المستهدف ٢٠ ضعف، المتحقق ٣٣">Target 20&times;, achieved 33&times;</span></figcaption>
+      </figure>
+      <figure data-img="img/siwa-ads.webp" data-cap="Siwa Food campaigns in Meta Ads Manager">
+        <img src="img/siwa-ads.webp" alt="Meta Ads Manager table for Siwa Food" loading="lazy">
+        <figcaption><b data-ar="سيوة فود">Siwa Food</b><span data-ar="حملات أغذية ومشروبات على ميتا">F&amp;B campaigns on Meta</span></figcaption>
+      </figure>
+      <figure data-img="img/b2b-oils-ads.webp" data-cap="B2B vegetable oils and detergents campaigns on Meta">
+        <img src="img/b2b-oils-ads.webp" alt="Meta Ads Manager table for B2B oils and detergents" loading="lazy">
+        <figcaption><b data-ar="زيوت ومنظفات B2B">B2B oils &amp; detergents</b><span data-ar="بيع لتجار، فانل ودورة بيع مختلفين">Selling to traders, a different funnel</span></figcaption>
+      </figure>
+      <figure data-img="img/flowlife-web.webp" data-cap="FlowLife website: daily sales totalling 237,409.26">
+        <img src="img/flowlife-web.webp" alt="FlowLife daily sales dashboard" loading="lazy">
+        <figcaption><b data-ar="فلو لايف · الموقع">FlowLife &middot; website</b><span class="n" data-ar="مبيعات يومية بإجمالي ٢٣٧٬٤٠٩">Daily sales totalling 237,409</span></figcaption>
+      </figure>
+      <figure data-img="img/flowlife-tiktok.webp" data-cap="FlowLife ad groups on TikTok">
+        <img src="img/flowlife-tiktok.webp" alt="TikTok ads manager table for FlowLife" loading="lazy">
+        <figcaption><b data-ar="فلو لايف · تيك توك">FlowLife &middot; TikTok</b><span data-ar="الـ ad groups وتوزيعها">The ad groups and how they split</span></figcaption>
+      </figure>
+      <figure data-img="img/flowlife-meta.webp" data-cap="FlowLife campaigns in Meta Ads Manager">
+        <img src="img/flowlife-meta.webp" alt="Meta Ads Manager table for FlowLife" loading="lazy">
+        <figcaption><b data-ar="فلو لايف · ميتا">FlowLife &middot; Meta</b><span data-ar="نفس الهدف من قناة تانية">The same goal from a second channel</span></figcaption>
+      </figure>
+      <figure data-img="img/humus-ads.webp" data-cap="Humus Refi on Google Ads: 31.9K clicks, 531K impressions, SAR 0.22 average CPC on SAR 7.06K">
+        <img src="img/humus-ads.webp" alt="Google Ads dashboard for Humus Refi" loading="lazy">
+        <figcaption><b data-ar="حمص ريفي · جوجل آدز">Humus Refi &middot; Google Ads</b><span class="n" data-ar="٣١٫٩ ألف كليك · ٥٣١ ألف ظهور · ٠٫٢٢ ريال للكليك">31.9K clicks &middot; 531K impressions &middot; SAR 0.22 CPC</span></figcaption>
+      </figure>
+      <figure data-img="img/modest-wear-ads.webp" data-cap="Modest wear store campaigns in Meta Ads Manager">
+        <img src="img/modest-wear-ads.webp" alt="Meta Ads Manager table for a modest wear store" loading="lazy">
+        <figcaption><b data-ar="متجر ملابس محتشمة">Modest wear store</b><span data-ar="حملات الكولكشن على ميتا">Collection campaigns on Meta</span></figcaption>
+      </figure>
+    </div>
+    <p class="pf-note" data-ar="كل اللقطات دي من حسابات شغّالة بالفعل. الأرقام في الصور هي نفسها الأرقام في الحالات اللي فوق — من غير تعديل ولا إعادة تنسيق.">Every screenshot above comes from a live account. The figures in the images are the same figures quoted in the cases, with no editing and no reformatting.</p>
+  </div>
+</section>
+
+<style>
+  .mth{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--line);
+       border:1px solid var(--line);margin-top:clamp(26px,3.6vw,40px)}
+  .st{background:var(--ink-2);padding:26px 22px;transition:background .3s}
+  .st:hover{background:var(--ink-3)}
+  .st .r{font-family:var(--disp);font-size:13px;letter-spacing:.2em;color:var(--gold);display:block;
+         margin-bottom:15px;transition:letter-spacing .3s}
+  .st:hover .r{letter-spacing:.34em}
+  .st h3{font-size:17px;line-height:1.25;margin-bottom:10px}
+  .st p{font-size:13.2px;color:var(--mut)}
+  .mth-note{margin-top:28px;font-size:15px;color:var(--mut-2);max-width:72ch}
+  .mth-note b{color:var(--bone);font-weight:500}
+</style>
+<section class="sec" id="method">
+  <div class="w">
+    <div class="sh"><span class="no n">05</span><span class="nm lbl" data-ar="طريقة الشغل">Method</span><span class="ct n" data-ar="٥ خطوات">5 steps</span></div>
+    <h2 class="h2" style="max-width:23ch" data-ar="نفس الخمس خطوات، في كل حساب، كل مرة">The same five steps, on every account, every time</h2>
+    <div class="mth">
+      <div class="st"><span class="r">I</span><h3 data-ar="اقرأ السوق">Read the market</h3>
+        <p data-ar="نوع الطلب، المنافسين، سلّم الأسعار، والاعتراض اللي العميل بيقف عنده قبل ما يشتري.">Demand type, competitors, the price ladder, and the objection a customer hits right before buying.</p></div>
+      <div class="st"><span class="r">II</span><h3 data-ar="ابني الميديا بلان">Build the media plan</h3>
+        <p data-ar="القنوات، توزيع البدجت، وكل كامبين مسؤولة عن حاجة واحدة — مش كله في كله.">Channels, budget split, and one clear job per campaign instead of everything doing everything.</p></div>
+      <div class="st"><span class="r">III</span><h3 data-ar="اكتب الكريتيف على الاعتراض">Brief against the objection</h3>
+        <p data-ar="الكريتيف بيتكتب ضد السبب اللي بيمنع الشرا، مش عشان يوصف المنتج تاني.">The creative is written against the reason people do not buy, not to describe the product again.</p></div>
+      <div class="st"><span class="r">IV</span><h3 data-ar="اختبر بمتغير واحد">Test one variable</h3>
+        <p data-ar="متغير واحد في المرة، وببدجت كافي إن النتيجة يبقى ليها معنى.">One variable at a time, with enough budget behind it for the result to mean something.</p></div>
+      <div class="st"><span class="r">V</span><h3 data-ar="سكيل واحتفظ">Scale and keep</h3>
+        <p data-ar="ارفع اللي شغّال، واقفل التسريب: ريتارجتنج، فانل رجوع، وريتنشن.">Raise what works and close the leak: retargeting, a return funnel, retention.</p></div>
+    </div>
+    <p class="mth-note" data-ar="الجزء اللي العملاء بيلاحظوه أكتر هو الخطوة التالتة. أحسن كريتيف في باغة كان <b>اعتراض</b>. أقوى زاوية في أفريكا ريليف كانت <b>مقارنة</b> المتبرع كان بيعملها في سره. وأحسن شهر في لدن جه من إننا <b>وقفنا</b> أربع عروض، مش من إننا ضفنا خامس.">The part clients notice most is step three. Bagha&rsquo;s best creative was an <b>objection</b>. Africa Relief&rsquo;s best angle was a <b>comparison</b> the donor was already making privately. Ladun&rsquo;s best month came from <b>killing</b> four offers, not from adding a fifth.</p>
+  </div>
+</section>
+
+<style>
+  .ct-grid{display:grid;grid-template-columns:1fr auto;gap:clamp(26px,5vw,64px);align-items:center}
+  .ct-grid h2{font-size:clamp(28px,5vw,56px);line-height:1.06;max-width:16ch}
+  .ct-grid h2 em{font-style:italic;color:var(--gold)}
+  html[dir="rtl"] .ct-grid h2 em{font-style:normal}
+  .ct-sub{color:var(--mut-2);margin-top:20px;max-width:46ch;font-size:16px}
+  .ct-list{display:flex;flex-direction:column;gap:1px;min-width:min(100%,310px);background:var(--line);border:1px solid var(--line)}
+  .ct-item{display:flex;flex-direction:column;gap:4px;background:var(--ink-2);padding:16px 20px;transition:.25s}
+  a.ct-item:hover{background:var(--gold-wash);transform:translateX(4px)}
+  html[dir="rtl"] a.ct-item:hover{transform:translateX(-4px)}
+  .ct-item .cv{font-size:15px;color:var(--bone);direction:ltr;text-align:start}
+  footer{padding-block:24px;font-size:12px;color:var(--mut)}
+  footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+  footer .n{direction:ltr;unicode-bidi:isolate}
+  @media (max-width:860px){ .ct-grid{grid-template-columns:1fr} }
+</style>
+<section class="sec" id="contact" style="background:radial-gradient(760px 380px at 18% 100%,rgba(201,162,39,.11),transparent 64%)">
+  <div class="w">
+    <div class="sh"><span class="no n">06</span><span class="nm lbl" data-ar="تواصل">Contact</span><span class="ct" data-ar="الرد خلال ٢٤ ساعة">Reply within 24 hours</span></div>
+    <div class="ct-grid">
+      <div>
+        <h2 data-ar="ابعتلي الحساب، وأقولك <em>الفلوس بتضيع فين</em>">Send me the account and I will tell you <em>where the money is leaking</em></h2>
+        <p class="ct-sub" data-ar="لو عندك حملة واقفة، أو حساب شغال بس العائد مش مقنع، ابعتلي الأرقام. أول رد هيكون تشخيص مش عرض سعر.">If a campaign has stalled, or the account is running but the return does not convince you, send the numbers over. The first thing you get back is a diagnosis, not a quote.</p>
+      </div>
+      <div class="ct-list">
+        <a class="ct-item" href="https://wa.me/201279949499" target="_blank" rel="noopener">
+          <span class="lbl" data-ar="واتساب / موبايل">WhatsApp / phone</span><span class="cv n">+20 127 994 9499</span></a>
+        <a class="ct-item" href="mailto:t.elsayedasaad94@gmail.com">
+          <span class="lbl" data-ar="إيميل">Email</span><span class="cv">t.elsayedasaad94@gmail.com</span></a>
+        <div class="ct-item">
+          <span class="lbl" data-ar="المكان">Based in</span><span class="cv" data-ar="الإسكندرية، مصر — شغل عن بُعد في الخليج وأمريكا">Alexandria, Egypt &mdash; remote across the Gulf and the US</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="w">
+    <span data-ar="طارق السيد — مشتري وسائط وستراتيجيست">Tarek Elsayed &mdash; performance media buyer &amp; strategist</span>
+    <span class="n">+20 127 994 9499 &middot; t.elsayedasaad94@gmail.com</span>
+  </div>
+</footer>
+
+<style>
+  /* ---- account sheet ---- */
+  .sheet{position:fixed;inset:0;z-index:90;display:none}
+  .sheet.open{display:block}
+  .sheet-bd{position:absolute;inset:0;background:rgba(4,4,5,.8);backdrop-filter:blur(6px);animation:fade .25s ease}
+  .sheet-card{position:absolute;inset-inline-end:0;inset-block:0;width:min(580px,100%);background:var(--ink-2);
+              border-inline-start:1px solid var(--line-2);display:flex;flex-direction:column;
+              animation:slin .4s cubic-bezier(.22,.7,.3,1)}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes slin{from{transform:translateX(100%)}to{transform:none}}
+  html[dir="rtl"] .sheet-card{animation-name:slinR}
+  @keyframes slinR{from{transform:translateX(-100%)}to{transform:none}}
+  .sheet-top{display:flex;align-items:flex-start;gap:16px;padding:22px 26px 18px;border-bottom:1px solid var(--line)}
+  .sheet-top h3{font-size:clamp(22px,3.3vw,30px);line-height:1.12;margin-top:9px}
+  .xbtn{flex:none;width:36px;height:36px;border:1px solid var(--line-2);background:none;color:var(--mut);
+        font-size:18px;line-height:1;cursor:pointer;transition:.2s;font-family:inherit}
+  .xbtn:hover{border-color:var(--gold);color:var(--gold);background:var(--gold-wash)}
+  .sheet-body{overflow-y:auto;padding:22px 26px 34px;flex:1}
+  .sheet-body h4{font-size:10px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);
+                 font-family:var(--ui);margin:22px 0 10px}
+  html[dir="rtl"] .sheet-body h4{font-family:var(--ar);letter-spacing:.03em;font-size:12.5px;font-weight:500}
+  .sheet-body h4:first-child{margin-top:0}
+  .sheet-body p{font-size:14.6px;color:var(--mut-2);line-height:1.74}
+  .sheet-body p+p{margin-top:11px}
+  .sheet-body b{color:var(--bone);font-weight:500}
+  .sheet-body em{font-style:italic;color:var(--gold-2)}
+  .sheet-cells{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
+               border:1px solid var(--line);margin-bottom:22px}
+  .sheet-cells div{background:var(--ink-3);padding:16px 18px}
+  .sheet-cells .v{font-family:var(--disp);font-size:24px;line-height:1;color:var(--bone);display:block;
+                  font-variant-numeric:tabular-nums}
+  html[dir="rtl"] .sheet-cells .v{direction:ltr;unicode-bidi:isolate;text-align:right}
+  .sheet-cells .hiv{color:var(--gold)}
+  .sheet-cells .k{font-size:9.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--mut);
+                  display:block;margin-top:8px}
+  html[dir="rtl"] .sheet-cells .k{letter-spacing:0;font-size:11.5px;font-weight:400}
+  .sheet-note{font-size:12.2px;color:var(--mut);margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+  .sheet-cta{display:inline-flex;align-items:center;gap:9px;margin-top:22px;padding:12px 20px;border:1px solid var(--gold);
+             color:var(--gold);font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;
+             transition:.22s;cursor:pointer;background:none;font-family:inherit}
+  html[dir="rtl"] .sheet-cta{letter-spacing:.02em;font-size:13px;text-transform:none;font-weight:500}
+  .sheet-cta:hover{background:var(--gold);color:var(--ink)}
+  @media (max-width:640px){ .sheet-card{width:100%;border-inline-start:0} }
+
+  /* ---- lightbox ---- */
+  .lb{position:fixed;inset:0;z-index:95;display:none;background:rgba(4,4,5,.94);backdrop-filter:blur(4px)}
+  .lb.open{display:flex;flex-direction:column;animation:fade .2s ease}
+  .lb-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px clamp(16px,4vw,34px);
+          border-bottom:1px solid var(--line)}
+  .lb-cap{font-size:13px;color:var(--mut-2);max-width:72ch}
+  .lb-stage{flex:1;display:grid;place-items:center;padding:clamp(14px,3vw,30px);overflow:auto}
+  .lb-stage img{max-width:100%;max-height:100%;border:1px solid var(--line-2)}
+
+  /* ---- motion, added by script so the page is complete without it ---- */
+  .pre{opacity:0;transform:translateY(18px)}
+  .pre.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.22,.7,.3,1),transform .7s cubic-bezier(.22,.7,.3,1);
+          transition-delay:var(--d,0ms)}
+  .totop{position:fixed;inset-inline-end:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:60;
+         width:44px;height:44px;border:1px solid var(--line-2);background:rgba(9,9,10,.84);backdrop-filter:blur(8px);
+         color:var(--gold);display:grid;place-items:center;cursor:pointer;font-size:15px;font-family:inherit;
+         opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s}
+  .totop.show{opacity:1;visibility:visible;transform:none}
+  .totop:hover{border-color:var(--gold);background:var(--gold);color:var(--ink)}
+  .swap{animation:swapIn .32s cubic-bezier(.22,.7,.3,1)}
+  @keyframes swapIn{from{opacity:.3;filter:blur(1.4px)}to{opacity:1;filter:none}}
+  @media (prefers-reduced-motion:reduce){ .pre,.pre.in{opacity:1!important;transform:none!important}
+    .hero-glow{display:none} .sheet-bd,.sheet-card,.lb{animation:none} }
+</style>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-bd" data-close></div>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-top">
+      <div style="flex:1"><p class="lbl" id="sheetMeta"></p><h3 id="sheetTitle"></h3></div>
+      <button class="xbtn" type="button" data-close aria-label="Close">&times;</button>
+    </div>
+    <div class="sheet-body" id="sheetBody"></div>
+  </div>
+</div>
+
+<div class="lb" id="lb" hidden>
+  <div class="lb-bar">
+    <p class="lb-cap" id="lbCap"></p>
+    <button class="xbtn" type="button" data-lbclose aria-label="Close">&times;</button>
+  </div>
+  <div class="lb-stage"><img id="lbImg" alt=""></div>
+</div>
+
+<button class="totop" id="totop" type="button" aria-label="Back to top">&uarr;</button>
+
+<script>
+  function setLang(lang){
+    var isAr = lang === 'ar';
+    document.querySelectorAll('[data-ar]').forEach(function(el){
+      if (el.querySelector('[data-ar]')) return;
+      if (!el.dataset.en) el.dataset.en = el.innerHTML.trim();
+      el.innerHTML = isAr ? el.dataset.ar : el.dataset.en;
+    });
+    var r = document.documentElement;
+    r.lang = isAr ? 'ar' : 'en';
+    r.dir  = isAr ? 'rtl' : 'ltr';
+    document.getElementById('b-ar').setAttribute('aria-pressed', isAr);
+    document.getElementById('b-en').setAttribute('aria-pressed', !isAr);
+    document.body.classList.remove('swap'); void document.body.offsetWidth;
+    document.body.classList.add('swap');
+    try { localStorage.setItem('te-lang', lang); } catch (e) {}
+  }
+  try { if (localStorage.getItem('te-lang') === 'ar') setLang('ar'); } catch (e) {}
+</script>
+
+<script>
+window.ACCOUNTS = {
+  bagha:{
+    name:{en:'Bagha Store', ar:'باغة ستور'},
+    meta:{en:'Egypt &mdash; Meta &mdash; automotive lighting', ar:'مصر — ميتا — إضاءة سيارات'},
+    cells:[{v:'122&times;', hi:1, k:{en:'best flight ROAS', ar:'أعلى عائد في دفعة'}},
+           {v:'10.44%', k:{en:'best CTR', ar:'أعلى نسبة نقر'}},
+           {v:'0.97', k:{en:'EGP per message', ar:'جنيه تكلفة الرسالة'}},
+           {v:'2,800', k:{en:'EGP monthly budget', ar:'جنيه بدجت شهري'}}],
+    secs:[
+      {h:{en:'Where it was stuck', ar:'فين كانت واقفة'}, p:{
+        en:['A competitor casts a headlight for 400 to 500 EGP. Bagha averages <b>3,500</b>. Every conversation died on that number.',
+            'The owner answered every message himself, with no sales training and no retargeting funnel behind him.'],
+        ar:['في منافس بيصبّ الباغة بـ ٤٠٠ أو ٥٠٠ جنيه. متوسط باغة ستور <b>٣٥٠٠</b>. كل محادثة كانت بتموت عند الرقم ده.',
+            'وصاحب المحل بيرد بنفسه على كل رسالة من غير مهارات بيع ومن غير فانل ريتارجتنج وراه.']}},
+      {h:{en:'What changed', ar:'اللي اتغيّر'}, p:{
+        en:['We stopped defending the price and started selling the guarantee: <b>five years against colour change, fogging and water leakage</b>.',
+            'One creative opened in the customer&rsquo;s own voice &mdash; <em>you are greedy, that other guy casts for 500</em> &mdash; then placed the two results side by side. It became the highest-reach creative in the account.'],
+        ar:['بطّلنا ندافع عن السعر وبدأنا نبيع الضمان: <b>٥ سنين ضد تغيّر اللون والتشويش ودخول المياه</b>.',
+            'وكريتيف بيفتح بصوت العميل نفسه — <em>انتوا جشعين، فلان بيصبّ بـ ٥٠٠</em> — وبعدها مقارنة النتيجتين جنب بعض. طلع أعلى ريتش في الحساب كله.']}}],
+    table:{head:{en:['Cities','Reach','CTR','Spend','Sales','ROAS'], ar:['المناطق','ريتش','CTR','إنفاق','مبيعات','ROAS']},
+           rows:[['Suez &middot; Alex &middot; Cairo','95,008','10.44%','1,475','180,000','122&times;'],
+                 ['Cairo &middot; Alexandria','126,816','6.88%','2,228','210,000','94&times;'],
+                 ['Cairo','35,776','8.03%','443','55,796','94&times;']]},
+    shots:[{src:'img/bagha-camp-1.webp', cap:{en:'1,521 conversations at $0.0314 each', ar:'١٬٥٢١ محادثة بتكلفة ٠٫٠٣١٤ دولار'}},
+           {src:'img/bagha-camp-2.webp', cap:{en:'1,365 conversations at $0.0528, $72.11 spent', ar:'١٬٣٦٥ محادثة بـ ٠٫٠٥٢٨ دولار، إنفاق ٧٢٫١١'}},
+           {src:'img/bagha-camp-3.webp', cap:{en:'New Cairo branch: 448 conversations', ar:'فرع التجمع: ٤٤٨ محادثة'}},
+           {src:'img/bagha-ad-2.webp', cap:{en:'One of the creatives', ar:'واحد من الكريتيفات'}}],
+    note:{en:'All table figures in EGP. Top creative reached 219.4K with 17,236 clicks.',
+          ar:'أرقام الجدول بالجنيه المصري. أعلى كريتيف وصل ٢١٩٫٤ ألف ريتش و ١٧٬٢٣٦ كليك.'},
+    cta:'#work'
+  },
+  ladun:{
+    name:{en:'Ladun', ar:'لدن للعود'},
+    meta:{en:'Saudi Arabia &mdash; TikTok &mdash; oud &amp; bakhoor', ar:'السعودية — تيك توك — عود وبخور'},
+    cells:[{v:'6,037', hi:1, k:{en:'orders', ar:'أوردر'}},
+           {v:'7.10&times;', k:{en:'return on ad spend', ar:'عائد على الإنفاق'}},
+           {v:'23.87', k:{en:'SAR cost per order', ar:'ريال تكلفة الأوردر'}},
+           {v:'144.1K', k:{en:'SAR spent in 17 days', ar:'ريال إنفاق في ١٧ يوم'}}],
+    secs:[
+      {h:{en:'Where it was stuck', ar:'فين كانت واقفة'}, p:{
+        en:['The site leaked at <b>every</b> stage of the funnel, and several offers ran at once so nobody could tell which one carried the revenue.'],
+        ar:['الموقع كان بيسرّب في <b>كل</b> مرحلة من الفانل، وكان في عروض كتير شغالة مع بعض فمحدش يعرف أنهي واحد شايل المبيعات.']}},
+      {h:{en:'What changed', ar:'اللي اتغيّر'}, p:{
+        en:['The store runs on Salla, so the site fixes we wanted were not available. We made the offer carry the weight instead.',
+            'Isolated the offers, ran them against each other until one pulled clear, killed the rest, and scaled the winner for <b>seventeen straight days</b>.'],
+        ar:['المتجر شغال على سلة، يعني تعديلات الموقع مكنتش متاحة. فخلّينا العرض هو اللي يشيل الحمل.',
+            'عزلنا العروض وشغّلناهم ضد بعض لحد ما واحد طلع قدّام، وقفنا الباقي، وسكيلنا الفايز <b>١٧ يوم ورا بعض</b>.']}}],
+    shots:[{src:'img/ladun-orders.webp', cap:{en:'The order log behind the 6,037 orders', ar:'سجل الأوردرات اللي ورا الـ ٦٬٠٣٧'}}],
+    note:{en:'Total spend 144,126.85 SAR on TikTok across 17 days.', ar:'إجمالي الإنفاق ١٤٤٬١٢٦٫٨٥ ريال على تيك توك خلال ١٧ يوم.'},
+    cta:'#work'
+  },
+  africa:{
+    name:{en:'Africa Relief', ar:'أفريكا ريليف'},
+    meta:{en:'United States &mdash; Meta, Google Ads &amp; SEO', ar:'أمريكا — ميتا وجوجل آدز وسيو'},
+    cells:[{v:'$92.2K', hi:1, k:{en:'donations raised', ar:'قيمة التبرعات'}},
+           {v:'11.4&times;', k:{en:'return on ad spend', ar:'عائد على الإنفاق'}},
+           {v:'23.35%', k:{en:'conversion rate', ar:'نسبة التحويل'}},
+           {v:'$17.40', k:{en:'cost per donation', ar:'تكلفة التبرع'}}],
+    secs:[
+      {h:{en:'Where it was stuck', ar:'فين كانت واقفة'}, p:{
+        en:['Donations only came from existing followers, the organisation was invisible next to household-name charities, and US inflation had people spending on basics.'],
+        ar:['التبرعات كلها من المتابعين الحاليين، والاسم مش موجود وسط أسماء خيرية كل بيت يعرفها، والتضخم خلّى الناس بتصرف على الأساسيات.']}},
+      {h:{en:'What changed', ar:'اللي اتغيّر'}, p:{
+        en:['Three channels with three jobs: SEO for intent, Google Ads to capture it, Meta for awareness. <b>Annual packages</b> replaced one-off gifts. Partnerships with <b>PayPal</b> and <b>Islamic Relief</b> borrowed trust.',
+            'And the sharpest angle asked donors to compare where their generosity already goes: influencers funding a luxury lifestyle, against food, water and education.'],
+        ar:['تلات قنوات وتلات وظايف: سيو للنية، جوجل آدز للالتقاط، وميتا للـ awareness. و<b>باكدچات سنوية</b> بدل التبرع مرة واحدة. وشراكات مع <b>باي بال</b> و <b>Islamic Relief</b> عشان يستعيروا ثقة.',
+            'وأقوى زاوية كانت بتسأل المتبرع يقارن فلوسه رايحة فين: إنفلونسرز بيعيشوا حياة فاخرة، ولا أكل وميّة وتعليم.']}}],
+    shots:[{src:'img/africa-ads.webp', cap:{en:'1.84K clicks, $92.2K conversion value, $8.02K cost', ar:'١٫٨٤ ألف كليك · ٩٢٫٢ ألف دولار قيمة تحويل · ٨٫٠٢ ألف تكلفة'}},
+           {src:'img/africa-creative.webp', cap:{en:'The ad that asked donors where their money already goes', ar:'الإعلان اللي سأل المتبرع فلوسه رايحة فين'}}],
+    note:{en:'461 donations against $8,020 of ad spend.', ar:'٤٦١ تبرع مقابل إنفاق إعلاني ٨٬٠٢٠ دولار.'},
+    cta:'#work'
+  },
+  pubs:{
+    name:{en:'Pub&rsquo;s Pizza', ar:'بابس بيتزا'},
+    meta:{en:'Egypt &mdash; Meta &mdash; messaging', ar:'مصر — ميتا — رسايل'},
+    cells:[{v:'33&times;', hi:1, k:{en:'achieved ROAS', ar:'العائد المتحقق'}},
+           {v:'20&times;', k:{en:'target ROAS', ar:'العائد المستهدف'}}],
+    secs:[
+      {h:{en:'The brief', ar:'المطلوب'}, p:{
+        en:['A messaging campaign with a target return of 20&times;.'], ar:['حملة رسايل والمستهدف فيها عائد ٢٠ ضعف.']}},
+      {h:{en:'The result', ar:'النتيجة'}, p:{
+        en:['It came in at <b>33&times;</b>. The gap came from matching the offer to the delivery radius rather than widening the audience &mdash; a pizza ad reaching someone outside the delivery zone is a paid impression that can never convert.'],
+        ar:['طلعت <b>٣٣ ضعف</b>. الفرق جه من إننا ظبطنا العرض على نطاق الدليفري بدل ما نوسّع الأوديانس — إعلان بيتزا بيوصل لحد برّه نطاق التوصيل ده إنفاق مستحيل يتحوّل.']}}],
+    shots:[{src:'img/pizza-ads.webp', cap:{en:'The messaging campaigns in Ads Manager', ar:'حملات الرسايل في Ads Manager'}}]
+  },
+  lushelle:{
+    name:{en:'Lushelle Clinic', ar:'عيادة لوشيل'},
+    meta:{en:'Egypt &mdash; Meta &mdash; beauty clinic, messaging', ar:'مصر — ميتا — عيادة تجميل، رسايل'},
+    cells:[{v:'28.8&times;', hi:1, k:{en:'achieved ROAS', ar:'العائد المتحقق'}},
+           {v:'45,000', k:{en:'monthly spend', ar:'إنفاق شهري'}}],
+    secs:[
+      {h:{en:'The account', ar:'الحساب'}, p:{
+        en:['A beauty clinic running messaging campaigns at <b>45,000 a month</b>, holding a 28.8&times; achieved return.'],
+        ar:['عيادة تجميل شغالة بحملات رسايل بـ <b>٤٥ ألف شهريًا</b>، ومحافظة على عائد متحقق ٢٨٫٨ ضعف.']}},
+      {h:{en:'Why that is the hard part', ar:'ليه دي الجزء الصعب'}, p:{
+        en:['At that budget the challenge is not getting a first good month. It is holding the return while the spend stays high, which means refreshing the creative <b>before</b> fatigue shows in the cost per message, not after.'],
+        ar:['عند البدجت ده التحدي مش أول شهر كويس. التحدي إنك تحافظ على العائد والإنفاق عالي، يعني تجدّد الكريتيف <b>قبل</b> ما التعب يبان في تكلفة الرسالة مش بعده.']}}],
+    shots:[{src:'img/clinic-ads.webp', cap:{en:'The clinic account in Ads Manager', ar:'حساب العيادة في Ads Manager'}}]
+  },
+  siwa:{
+    name:{en:'Siwa Food', ar:'سيوة فود'},
+    meta:{en:'Egypt &mdash; Meta &mdash; B2B food &amp; detergents', ar:'مصر — ميتا — أغذية ومنظفات B2B'},
+    secs:[
+      {h:{en:'The account', ar:'الحساب'}, p:{
+        en:['Siwa Food sells <b>vegetable oils and detergents B2B</b> on Meta &mdash; to traders and shop owners, not to consumers.'],
+        ar:['سيوة فود بتبيع <b>زيوت نباتية ومنظفات B2B</b> على ميتا — لتجار وأصحاب محلات، مش لمستهلك نهائي.']}},
+      {h:{en:'What that changes', ar:'ده بيغيّر إيه'}, p:{
+        en:['A different funnel and a much longer sales cycle. The creative speaks about margin, turnover and supply reliability instead of appetite, and a lead is judged on <b>order size</b> rather than order count.'],
+        ar:['فانل مختلف ودورة بيع أطول بكتير. الكريتيف بيتكلم عن الهامش ومعدل الدوران وثبات التوريد مش عن الشهية، والليد بيتقيّم بـ<b>حجم الأوردر</b> مش بعدد الأوردرات.']}}],
+    shots:[{src:'img/siwa-ads.webp', cap:{en:'Siwa Food campaigns on Meta', ar:'حملات سيوة فود على ميتا'}},
+           {src:'img/b2b-oils-ads.webp', cap:{en:'The B2B oils and detergents campaigns', ar:'حملات الزيوت والمنظفات B2B'}}]
+  },
+  flowlife:{
+    name:{en:'FlowLife', ar:'فلو لايف'},
+    meta:{en:'Saudi Arabia &mdash; Mecca &mdash; website, TikTok &amp; Meta', ar:'السعودية — مكة — موقع وتيك توك وميتا'},
+    cells:[{v:'237,409', hi:1, k:{en:'total sales on the site', ar:'إجمالي مبيعات الموقع'}},
+           {v:'3', k:{en:'channels in sync', ar:'قنوات متزامنة'}}],
+    secs:[
+      {h:{en:'The account', ar:'الحساب'}, p:{
+        en:['A men&rsquo;s spa in Mecca, running on three channels at the same time.'], ar:['سبا رجالي في مكة، شغال على تلات قنوات في نفس الوقت.']}},
+      {h:{en:'How it was split', ar:'التقسيمة'}, p:{
+        en:['The <b>website carries the booking step</b> rather than the inbox, with TikTok and Meta both pointed at the same goal instead of competing for the same click. For a service with fixed capacity, a booking that lands in a calendar is worth more than a message that lands in a queue.'],
+        ar:['<b>الموقع هو اللي شايل خطوة الحجز</b> مش الإنبوكس، وتيك توك وميتا الاتنين على نفس الهدف بدل ما يتنافسوا على نفس الكليك. في خدمة طاقتها محدودة، حجز بيدخل الكالندر أغلى من رسالة بتدخل في طابور.']}}],
+    shots:[{src:'img/flowlife-web.webp', cap:{en:'Daily sales on the site, 237,409 total', ar:'المبيعات اليومية على الموقع، إجمالي ٢٣٧٬٤٠٩'}},
+           {src:'img/flowlife-tiktok.webp', cap:{en:'The TikTok ad groups', ar:'الـ ad groups على تيك توك'}},
+           {src:'img/flowlife-meta.webp', cap:{en:'The Meta side of the same goal', ar:'جانب ميتا من نفس الهدف'}}]
+  },
+  humus:{
+    name:{en:'Humus Refi', ar:'حمص ريفي'},
+    meta:{en:'Saudi Arabia &mdash; Google Ads &mdash; food &amp; beverage', ar:'السعودية — جوجل آدز — أغذية ومشروبات'},
+    cells:[{v:'31.9K', hi:1, k:{en:'clicks', ar:'كليك'}},
+           {v:'531K', k:{en:'impressions', ar:'ظهور'}},
+           {v:'0.22', k:{en:'SAR average CPC', ar:'ريال متوسط تكلفة الكليك'}},
+           {v:'7.06K', k:{en:'SAR total cost', ar:'ريال إجمالي التكلفة'}}],
+    secs:[
+      {h:{en:'The account', ar:'الحساب'}, p:{
+        en:['A food and beverage brand in the Saudi market, run on Google Ads alongside the Meta and TikTok work for Ladun and FlowLife.'],
+        ar:['براند أغذية ومشروبات في السوق السعودي، شغال على جوجل آدز جنب شغل ميتا وتيك توك للدن وفلو لايف.']}},
+      {h:{en:'Reading the result', ar:'قراءة النتيجة'}, p:{
+        en:['<b>SAR 0.22</b> per click on 531K impressions is the number to look at here. At that cost, search traffic becomes cheap enough to use for testing offers, not just for capturing demand that already exists.'],
+        ar:['<b>٠٫٢٢ ريال</b> للكليك على ٥٣١ ألف ظهور هو الرقم المهم هنا. عند التكلفة دي، ترافيك السيرش بيبقى رخيص كفاية إنك تستخدمه في اختبار العروض، مش بس في التقاط طلب موجود أصلاً.']}}],
+    shots:[{src:'img/humus-ads.webp', cap:{en:'Google Ads: 31.9K clicks, 531K impressions, SAR 0.22 CPC', ar:'جوجل آدز: ٣١٫٩ ألف كليك · ٥٣١ ألف ظهور · ٠٫٢٢ ريال للكليك'}}]
+  }
+};
+</script>
+
+<script>
+(function(){
+  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- client ticker ---------- */
+  var brands = ['Bagha Store','Ladun','Africa Relief','Siwa Food','FlowLife','Pub\u2019s Pizza','Lushelle Clinic',
+    'Humus Refi','Trekka','Hadoota Masrya','Viva Sport Wear','Binmady','Kersh Keepers','Eleman Travel','TrendHouse',
+    'Zad Grocery','Brew & Chew','Gaballa Stores','Olive & Foam','My Dandra','Sahl Elbarka','Fayrouz Pediatric',
+    'Precision Accounting'];
+  var tk = document.getElementById('ticker');
+  if (tk) {
+    var row = brands.map(function(b){ return '<span>' + b + '</span>'; }).join('<span>&middot;</span>');
+    tk.innerHTML = '<div class="tk-row">' + row + '<span>&middot;</span></div>' +
+                   '<div class="tk-row" aria-hidden="true">' + row + '<span>&middot;</span></div>';
+  }
+
+  /* ---------- progress bar, nav state, back to top ---------- */
+  var bar = document.getElementById('bar'), nav = document.querySelector('.nav'),
+      totop = document.getElementById('totop'), tick = false;
+  function onScroll(){
+    var y = scrollY || 0, h = document.documentElement.scrollHeight - innerHeight;
+    if (bar) bar.style.width = (h > 0 ? (y / h) * 100 : 0).toFixed(2) + '%';
+    if (nav) nav.classList.toggle('on', y > 10);
+    if (totop) totop.classList.toggle('show', y > 900);
+    tick = false;
+  }
+  addEventListener('scroll', function(){ if (!tick) { tick = true; requestAnimationFrame(onScroll); } }, {passive:true});
+  onScroll();
+  totop.addEventListener('click', function(){ scrollTo({top:0, behavior: reduced ? 'auto' : 'smooth'}); });
+
+  /* ---------- reveal on scroll ---------- */
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -7% 0px', threshold:0.06}) : null;
+
+  if (io && !reduced) {
+    [['.sh',0],['.h2',0],['.lede',0],['.tp',70],['.ab > div, .quote',110],['.tags span',22],
+     ['.cl-row',55],['.case-hd, .case-grid > div, .case-grid > aside',70],['.shots-in figure',70],
+     ['.pf-grid figure',55],['.st',70],['.ct-grid > div, .ct-item',70]
+    ].forEach(function(g){
+      document.querySelectorAll(g[0]).forEach(function(el, i){
+        el.classList.add('pre');
+        el.style.setProperty('--d', Math.min(i * g[1], 400) + 'ms');
+        io.observe(el);
+      });
+    });
+  }
+
+  /* ---------- figures count up ---------- */
+  function countUp(el){
+    var raw = el.textContent.trim(), m = raw.match(/^([^0-9]*)([0-9][0-9.,]*)(.*)$/);
+    if (!m) return;
+    var pre = m[1], mid = m[2], post = m[3], comma = mid.indexOf(',') > -1;
+    var clean = mid.replace(/,/g,''), dot = clean.indexOf('.');
+    var dp = dot > -1 ? clean.length - dot - 1 : 0, target = parseFloat(clean);
+    if (!isFinite(target)) return;
+    function fmt(n){
+      var t = n.toFixed(dp);
+      if (comma) { var p = t.split('.'); p[0] = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ','); t = p.join('.'); }
+      return pre + t + post;
+    }
+    var t0 = performance.now(), dur = 1050;
+    el.textContent = fmt(0);
+    (function step(now){
+      var p = Math.min((now - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = fmt(target * e);
+      if (p < 1) requestAnimationFrame(step); else el.textContent = pre + mid + post;
+    })(t0);
+  }
+  if (io && !reduced) {
+    var nio = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { countUp(e.target); nio.unobserve(e.target); } });
+    }, {threshold:0.5});
+    document.querySelectorAll('.tp .v, .cell .v').forEach(function(el){ nio.observe(el); });
+  }
+
+  /* ---------- active section in the nav ---------- */
+  var links = [].slice.call(document.querySelectorAll('.nvl a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if (io) {
+    var sio = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (!e.isIntersecting) return;
+        var i = secs.indexOf(e.target);
+        links.forEach(function(a, j){ a.classList.toggle('on', j === i); });
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){ if (s) sio.observe(s); });
+  }
+
+  /* ---------- gold glow follows the pointer ---------- */
+  var hero = document.querySelector('.hero');
+  if (hero && !reduced && matchMedia('(pointer: fine)').matches) {
+    hero.addEventListener('pointermove', function(ev){
+      var r = hero.getBoundingClientRect();
+      hero.style.setProperty('--mx', ((ev.clientX - r.left) / r.width * 100).toFixed(1) + '%');
+      hero.style.setProperty('--my', ((ev.clientY - r.top) / r.height * 100).toFixed(1) + '%');
+    });
+  }
+
+  /* ---------- lightbox ---------- */
+  var lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'),
+      lbCap = document.getElementById('lbCap'), lbBack = null;
+  function openLb(fig){
+    lbBack = fig;
+    lbImg.src = fig.getAttribute('data-img');
+    lbImg.alt = fig.querySelector('img') ? fig.querySelector('img').alt : '';
+    lbCap.textContent = fig.getAttribute('data-cap') || '';
+    lb.hidden = false; lb.classList.add('open'); document.body.style.overflow = 'hidden';
+    lb.querySelector('[data-lbclose]').focus();
+  }
+  function closeLb(){
+    lb.classList.remove('open'); lb.hidden = true; lbImg.removeAttribute('src');
+    if (!document.getElementById('sheet').classList.contains('open')) document.body.style.overflow = '';
+    if (lbBack) lbBack.focus();
+  }
+
+  /* ---------- account sheet ---------- */
+  var A = window.ACCOUNTS || {};
+  var sh = document.getElementById('sheet'), shBody = document.getElementById('sheetBody'),
+      shTtl = document.getElementById('sheetTitle'), shMeta = document.getElementById('sheetMeta'),
+      cur = null, back = null;
+  function L(){ return document.documentElement.lang === 'ar' ? 'ar' : 'en'; }
+  function renderSheet(key){
+    var d = A[key], l = L(); if (!d) return;
+    shTtl.innerHTML = d.name[l]; shMeta.innerHTML = d.meta[l];
+    var h = '';
+    if (d.cells) {
+      h += '<div class="sheet-cells">';
+      d.cells.forEach(function(c){
+        h += '<div><span class="v' + (c.hi ? ' hiv' : '') + '">' + c.v + '</span><span class="k">' + c.k[l] + '</span></div>';
+      });
+      h += '</div>';
+    }
+    d.secs.forEach(function(s){
+      h += '<h4>' + s.h[l] + '</h4>';
+      s.p[l].forEach(function(p){ h += '<p>' + p + '</p>'; });
+    });
+    if (d.table) {
+      h += '<h4>' + (l === 'ar' ? 'الدفعات الإعلانية' : 'The flights') + '</h4><div class="tbl"><table><thead><tr>';
+      d.table.head[l].forEach(function(c){ h += '<th>' + c + '</th>'; });
+      h += '</tr></thead><tbody>';
+      d.table.rows.forEach(function(r){
+        h += '<tr>' + r.map(function(c, i){
+          return '<td' + (i === r.length - 1 ? ' style="color:var(--gold)"' : '') + '>' + c + '</td>';
+        }).join('') + '</tr>';
+      });
+      h += '</tbody></table></div>';
+    }
+    if (d.shots && d.shots.length) {
+      h += '<h4>' + (l === 'ar' ? 'من الداشبورد' : 'From the dashboard') + '</h4>';
+      h += '<div class="shots-in">';
+      d.shots.forEach(function(s){
+        h += '<figure data-img="' + s.src + '" data-cap="' + s.cap.en.replace(/"/g,'&quot;') + '">' +
+             '<img src="' + s.src + '" alt="" loading="lazy">' +
+             '<figcaption>' + s.cap[l] + '</figcaption></figure>';
+      });
+      h += '</div>';
+    }
+    if (d.note) h += '<p class="sheet-note">' + d.note[l] + '</p>';
+    if (d.cta) h += '<button class="sheet-cta" type="button" data-goto="' + d.cta + '">' +
+                    (l === 'ar' ? 'اقرأ القصة كاملة' : 'Read the full case') + ' &rarr;</button>';
+    shBody.innerHTML = h; shBody.scrollTop = 0;
+  }
+  function openSheet(key, trig){
+    cur = key; back = trig || null; renderSheet(key);
+    sh.hidden = false; sh.classList.add('open'); document.body.style.overflow = 'hidden';
+    sh.querySelector('.xbtn').focus();
+  }
+  function closeSheet(){
+    sh.classList.remove('open'); sh.hidden = true; cur = null;
+    if (!lb.classList.contains('open')) document.body.style.overflow = '';
+    if (back) back.focus();
+  }
+
+  document.addEventListener('click', function(ev){
+    var acc = ev.target.closest('[data-acc]');
+    if (acc) { openSheet(acc.getAttribute('data-acc'), acc); return; }
+    if (ev.target.closest('[data-lbclose]')) { closeLb(); return; }
+    if (ev.target.closest('[data-close]')) { closeSheet(); return; }
+    var fig = ev.target.closest('figure[data-img]');
+    if (fig) { openLb(fig); return; }
+    var go = ev.target.closest('[data-goto]');
+    if (go) { var t = go.getAttribute('data-goto'); closeSheet();
+              document.querySelector(t).scrollIntoView({behavior: reduced ? 'auto' : 'smooth'}); }
+  });
+  document.addEventListener('keydown', function(ev){
+    if (ev.key !== 'Escape') return;
+    if (lb.classList.contains('open')) closeLb();
+    else if (cur) closeSheet();
+  });
+
+  var prev = window.setLang;
+  window.setLang = function(l){ prev(l); if (cur) renderSheet(cur); };
+})();
+</script>
+</body>
+</html>
