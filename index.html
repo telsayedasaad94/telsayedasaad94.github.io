@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tarek Elsayed, media buyer</title>
-<meta name="claude:search" content="The portfolio site of Tarek Elsayed, a performance media buyer and strategist in Alexandria, Egypt, working across Egypt, Saudi Arabia, the UAE, Qatar and the United States. It opens on a black title card that writes out his name and then his job title before the page itself appears. Black and gold with a Bodoni wordmark, switchable between English and Arabic. Four case studies told as stories with real spend and return, a clickable client list that opens each account's numbers, and a gallery of Ads Manager, Shopify and Google Ads screenshots as proof.">
+<meta name="claude:search" content="The portfolio site of Tarek Elsayed, a performance media buyer and strategist in Alexandria, Egypt, working across Egypt, Saudi Arabia, the UAE, Qatar and the United States. It opens on a black title card that writes out his name and then his job title before the page itself appears. Its logo is a large leaning multiplication sign, one arm white and one gold. Black and gold with a Bodoni wordmark, switchable between English and Arabic. Four case studies told as stories with real spend and return, a clickable client list that opens each account's numbers, and a gallery of Ads Manager, Shopify and Google Ads screenshots as proof.">
 <meta name="description" content="Performance media buyer and strategist. Four years, five markets, 25+ brands. Case studies with real spend, real returns, and the dashboards behind them.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Crect x='9' y='9' width='46' height='46' fill='none' stroke='%23C9A227' stroke-width='2'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='25' fill='%23C9A227' text-anchor='middle'%3ETE%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Crect width='240' height='240' fill='%2308080A'/%3E%3Cg transform='skewX(-9) translate(20,0)' stroke-width='46' fill='none'%3E%3Cpath d='M46 48L174 192' stroke='%23F2F0EA'/%3E%3Cpath d='M174 48L46 192' stroke='%23C9A227'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Manrope:wght@200;300;400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@200;300;400;500;600&display=swap" rel="stylesheet">
@@ -73,22 +73,26 @@
   .intro.out{opacity:0;transform:translateY(-16px);pointer-events:none}
   .intro-in{position:relative;text-align:center;padding-inline:22px}
   .intro-in span{display:block}
+  .i0{opacity:0;transform:scale(.6) rotate(-25deg);transform-origin:50% 50%;
+      animation:iMark .85s cubic-bezier(.3,1.5,.5,1) .1s forwards;margin-bottom:clamp(18px,3vw,30px)}
+  .i0 svg{width:clamp(44px,7vw,72px);height:auto;margin:0 auto;display:block}
   .i1,.i2{font-family:var(--disp);font-weight:400;line-height:.94;font-size:clamp(40px,9vw,96px);
           opacity:0;transform:translateY(24px)}
-  .i1{color:var(--bone);animation:iRise .95s cubic-bezier(.22,.7,.3,1) .18s forwards}
-  .i2{color:var(--gold);font-style:italic;animation:iRise .95s cubic-bezier(.22,.7,.3,1) .46s forwards}
+  .i1{color:var(--bone);animation:iRise .95s cubic-bezier(.22,.7,.3,1) .62s forwards}
+  .i2{color:var(--gold);font-style:italic;animation:iRise .95s cubic-bezier(.22,.7,.3,1) .86s forwards}
   .i3{height:1px;width:0;background:var(--gold);margin:clamp(20px,3.2vw,32px) auto;
-      animation:iLine .75s cubic-bezier(.22,.7,.3,1) 1.15s forwards}
+      animation:iLine .75s cubic-bezier(.22,.7,.3,1) 1.5s forwards}
   .i4{font-family:var(--ui);font-size:clamp(9.5px,1.5vw,12px);font-weight:600;text-transform:uppercase;
       color:var(--mut-2);opacity:0;letter-spacing:.9em;text-indent:.9em;
-      animation:iSpread 1.15s cubic-bezier(.22,.7,.3,1) 1.3s forwards}
+      animation:iSpread 1.15s cubic-bezier(.22,.7,.3,1) 1.66s forwards}
   .i4.ar{font-family:var(--ar);text-transform:none;font-weight:500;font-size:clamp(12.5px,2vw,16px);
          letter-spacing:0;text-indent:0;transform:translateY(16px);
-         animation:iRise .95s cubic-bezier(.22,.7,.3,1) 1.3s forwards}
+         animation:iRise .95s cubic-bezier(.22,.7,.3,1) 1.66s forwards}
   .i5{margin-top:clamp(26px,4vw,40px);font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;
-      color:#4D4A45;opacity:0;animation:iFade .8s ease 2.1s forwards}
+      color:#4D4A45;opacity:0;animation:iFade .8s ease 2.45s forwards}
   .i5.ar{letter-spacing:.02em;text-transform:none;font-size:12px;font-family:var(--ar)}
   @keyframes iRise{to{opacity:1;transform:none}}
+  @keyframes iMark{to{opacity:1;transform:none}}
   @keyframes iLine{to{width:min(240px,54vw)}}
   @keyframes iSpread{from{opacity:0;letter-spacing:.9em;text-indent:.9em}
                      to{opacity:1;letter-spacing:.34em;text-indent:.34em}}
@@ -106,6 +110,10 @@
   el.className = 'intro';
   el.setAttribute('aria-hidden', 'true');
   el.innerHTML = '<div class="intro-in">' +
+    '<span class="i0"><svg viewBox="0 0 200 200" aria-hidden="true">' +
+      '<g transform="skewX(-9) translate(16,0)" stroke-width="36" fill="none">' +
+      '<path d="M30 28L150 172" stroke="#F4F2ED"/>' +
+      '<path d="M150 28L30 172" stroke="#C9A227"/></g></svg></span>' +
     '<span class="i1">Tarek</span>' +
     '<span class="i2">Elsayed</span>' +
     '<span class="i3"></span>' +
@@ -124,7 +132,7 @@
     document.documentElement.classList.remove('intro-on');
     setTimeout(function(){ if (el.parentNode) el.parentNode.removeChild(el); }, 850);
   }
-  var timer = setTimeout(end, 3100);
+  var timer = setTimeout(end, 3450);
   ['pointerdown','keydown','wheel','touchstart'].forEach(function(ev){
     addEventListener(ev, end, {once:true, passive:true});
   });
@@ -137,8 +145,8 @@
   .nav.on{box-shadow:0 1px 0 var(--gold-dim)}
   .nav .w{display:flex;align-items:center;justify-content:space-between;gap:14px;height:62px}
   .mk{display:flex;align-items:center;gap:11px}
-  .mk .bx{width:30px;height:30px;border:1px solid var(--gold);display:grid;place-items:center;flex:none}
-  .mk .bx b{font-family:var(--disp);font-size:13px;font-weight:400;color:var(--gold);line-height:1}
+  .mk .bx{flex:none;display:block;color:var(--bone);transition:transform .3s cubic-bezier(.22,.7,.3,1)}
+  .mk:hover .bx{transform:rotate(90deg)}
   .mk .tx{font-family:var(--disp);font-size:15px;color:var(--bone);white-space:nowrap;letter-spacing:.01em}
   .mk .tx i{font-style:italic;color:var(--gold)}
   .nvl{display:flex;gap:28px;font-size:12px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
@@ -158,7 +166,12 @@
 <nav class="nav">
   <div class="w">
     <a class="mk" href="#top" aria-label="Tarek Elsayed">
-      <span class="bx"><b>TE</b></span>
+      <svg class="bx" viewBox="0 0 200 200" width="26" height="26" aria-hidden="true">
+        <g transform="skewX(-9) translate(16,0)" stroke-width="42" fill="none">
+          <path d="M32 30L148 170" stroke="currentColor"/>
+          <path d="M148 30L32 170" stroke="var(--gold)"/>
+        </g>
+      </svg>
       <span class="tx">Tarek <i>Elsayed</i></span>
     </a>
     <div class="nvl">
@@ -854,7 +867,13 @@
 </section>
 <footer>
   <div class="w">
-    <span data-ar="طارق السيد — مشتري وسائط وستراتيجيست">Tarek Elsayed &mdash; performance media buyer &amp; strategist</span>
+    <span style="display:inline-flex;align-items:center;gap:10px">
+      <svg viewBox="0 0 200 200" width="15" height="15" aria-hidden="true" style="flex:none">
+        <g transform="skewX(-9) translate(16,0)" stroke-width="46" fill="none">
+          <path d="M34 32L146 168" stroke="#F4F2ED"/><path d="M146 32L34 168" stroke="#C9A227"/></g>
+      </svg>
+      <span data-ar="طارق السيد — مشتري وسائط وستراتيجيست">Tarek Elsayed &mdash; performance media buyer &amp; strategist</span>
+    </span>
     <span class="n">+20 127 994 9499 &middot; t.elsayedasaad94@gmail.com</span>
   </div>
 </footer>
