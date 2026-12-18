@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tarek Elsayed, media buyer</title>
-<meta name="claude:search" content="The portfolio site of Tarek Elsayed, a performance media buyer and strategist in Alexandria, Egypt, working across Egypt, Saudi Arabia, the UAE, Qatar and the United States. Black and gold with a Bodoni wordmark, switchable between English and Arabic. Four case studies told as stories with real spend and return, a clickable client list that opens each account's numbers, and a gallery of Ads Manager, Shopify and Google Ads screenshots as proof.">
+<meta name="claude:search" content="The portfolio site of Tarek Elsayed, a performance media buyer and strategist in Alexandria, Egypt, working across Egypt, Saudi Arabia, the UAE, Qatar and the United States. It opens on a black title card that writes out his name and then his job title before the page itself appears. Black and gold with a Bodoni wordmark, switchable between English and Arabic. Four case studies told as stories with real spend and return, a clickable client list that opens each account's numbers, and a gallery of Ads Manager, Shopify and Google Ads screenshots as proof.">
 <meta name="description" content="Performance media buyer and strategist. Four years, five markets, 25+ brands. Case studies with real spend, real returns, and the dashboards behind them.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Crect x='9' y='9' width='46' height='46' fill='none' stroke='%23C9A227' stroke-width='2'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='25' fill='%23C9A227' text-anchor='middle'%3ETE%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -62,6 +62,74 @@
   html[dir="rtl"] .prog i{margin-inline-start:auto}
 </style>
 <div class="prog" aria-hidden="true"><i id="bar"></i></div>
+
+<style>
+  /* ---- opening title card: built by script, so the page is complete without it ---- */
+  html.intro-on,html.intro-on body{overflow:hidden}
+  .intro{position:fixed;inset:0;z-index:200;background:var(--ink);display:grid;place-items:center;
+         transition:opacity .8s cubic-bezier(.4,0,.2,1),transform .8s cubic-bezier(.4,0,.2,1)}
+  .intro::before{content:"";position:absolute;inset:0;pointer-events:none;
+                 background:radial-gradient(640px 440px at 50% 46%,rgba(201,162,39,.15),transparent 70%)}
+  .intro.out{opacity:0;transform:translateY(-16px);pointer-events:none}
+  .intro-in{position:relative;text-align:center;padding-inline:22px}
+  .intro-in span{display:block}
+  .i1,.i2{font-family:var(--disp);font-weight:400;line-height:.94;font-size:clamp(40px,9vw,96px);
+          opacity:0;transform:translateY(24px)}
+  .i1{color:var(--bone);animation:iRise .95s cubic-bezier(.22,.7,.3,1) .18s forwards}
+  .i2{color:var(--gold);font-style:italic;animation:iRise .95s cubic-bezier(.22,.7,.3,1) .46s forwards}
+  .i3{height:1px;width:0;background:var(--gold);margin:clamp(20px,3.2vw,32px) auto;
+      animation:iLine .75s cubic-bezier(.22,.7,.3,1) 1.15s forwards}
+  .i4{font-family:var(--ui);font-size:clamp(9.5px,1.5vw,12px);font-weight:600;text-transform:uppercase;
+      color:var(--mut-2);opacity:0;letter-spacing:.9em;text-indent:.9em;
+      animation:iSpread 1.15s cubic-bezier(.22,.7,.3,1) 1.3s forwards}
+  .i4.ar{font-family:var(--ar);text-transform:none;font-weight:500;font-size:clamp(12.5px,2vw,16px);
+         letter-spacing:0;text-indent:0;transform:translateY(16px);
+         animation:iRise .95s cubic-bezier(.22,.7,.3,1) 1.3s forwards}
+  .i5{margin-top:clamp(26px,4vw,40px);font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;
+      color:#4D4A45;opacity:0;animation:iFade .8s ease 2.1s forwards}
+  .i5.ar{letter-spacing:.02em;text-transform:none;font-size:12px;font-family:var(--ar)}
+  @keyframes iRise{to{opacity:1;transform:none}}
+  @keyframes iLine{to{width:min(240px,54vw)}}
+  @keyframes iSpread{from{opacity:0;letter-spacing:.9em;text-indent:.9em}
+                     to{opacity:1;letter-spacing:.34em;text-indent:.34em}}
+  @keyframes iFade{to{opacity:1}}
+  @media (prefers-reduced-motion:reduce){ .intro{display:none} html.intro-on,html.intro-on body{overflow:auto} }
+</style>
+<script>
+(function(){
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ar = false;
+  try { ar = localStorage.getItem('te-lang') === 'ar'; } catch (e) {}
+  var role = ar ? 'مشتري وسائط وستراتيجيست' : 'Performance media buyer';
+  var skip = ar ? 'دوس في أي مكان للتخطي' : 'Click anywhere to skip';
+  var el = document.createElement('div');
+  el.className = 'intro';
+  el.setAttribute('aria-hidden', 'true');
+  el.innerHTML = '<div class="intro-in">' +
+    '<span class="i1">Tarek</span>' +
+    '<span class="i2">Elsayed</span>' +
+    '<span class="i3"></span>' +
+    '<span class="i4' + (ar ? ' ar' : '') + '">' + role + '</span>' +
+    '<span class="i5' + (ar ? ' ar' : '') + '">' + skip + '</span>' +
+    '</div>';
+  document.documentElement.classList.add('intro-on');
+  document.body.appendChild(el);
+
+  var done = false;
+  function end(){
+    if (done) return;
+    done = true;
+    clearTimeout(timer);
+    el.classList.add('out');
+    document.documentElement.classList.remove('intro-on');
+    setTimeout(function(){ if (el.parentNode) el.parentNode.removeChild(el); }, 850);
+  }
+  var timer = setTimeout(end, 3100);
+  ['pointerdown','keydown','wheel','touchstart'].forEach(function(ev){
+    addEventListener(ev, end, {once:true, passive:true});
+  });
+})();
+</script>
 
 <style>
   .nav{position:sticky;top:0;z-index:50;background:rgba(9,9,10,.88);backdrop-filter:blur(16px);
